@@ -24,8 +24,9 @@ const text = s => s.replace(/\r/g, '').trim();
 /* 이미 저장소에 있는 파일의 변경만 담습니다. 폴더에 넣어 둔 개인 파일은 올라가지 않습니다. */
 function commit(message) {
   must('바뀐 파일을 모으지 못했습니다.', git('add', '-u'));
-  if (git('diff', '--cached', '--quiet').ok) return;
+  if (git('diff', '--cached', '--quiet').ok) return false;
   must('바뀐 내용을 저장하지 못했습니다.', git('commit', '-q', '-m', message));
+  return true;
 }
 
 (async () => {
@@ -40,13 +41,19 @@ function commit(message) {
   console.log('2/4 앱 파일을 만듭니다...');
   console.log('    ' + must('앱 파일을 만들지 못했습니다. src 폴더의 내용을 확인해야 합니다.', run(process.execPath, [path.join(__dirname, 'build.js')])));
   const ver = /const VER='([^']+)'/.exec(fs.readFileSync(path.join(__dirname, 'build.js'), 'utf8'))[1];
-  commit('앱 업데이트 ' + ver);
+  const built = commit('앱 업데이트 ' + ver);
   const fresh = git('ls-files', '--others', '--exclude-standard').out;
   if (fresh) color(33, '    새 파일은 올리지 않았습니다:\n    ' + fresh.replace(/\n/g, '\n    '));
 
   console.log('3/4 GitHub에 올립니다...');
   if (must('올릴 내용을 확인하지 못했습니다.', git('rev-list', '--count', 'origin/main..HEAD')) === '0') console.log('    달라진 내용이 없어 올리지 않았습니다.');
-  else must('GitHub에 올리지 못했습니다.', git('push', '-q', 'origin', 'HEAD:main'));
+  else {
+    const push = git('push', '-q', 'origin', 'HEAD:main');
+    if (!push.ok) {
+      if (built) git('reset', '-q', 'HEAD~1'); // 만든 파일의 저장만 취소해 다음 실행 때 충돌을 막습니다. 고친 원본은 그대로입니다
+      stop('GitHub에 올리지 못했습니다. 고친 내용은 PC에 그대로 있으니 다시 실행하면 됩니다.', push.err);
+    }
+  }
 
   console.log('4/4 앱 주소에 반영됐는지 확인합니다...');
   const mine = text(fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8'));
