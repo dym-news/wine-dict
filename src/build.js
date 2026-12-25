@@ -3,6 +3,8 @@ const fs=require('fs'),path=require('path'),rd=f=>fs.readFileSync(path.join(__di
 const font=(n,f,w)=>`@font-face{font-family:"${n}";font-weight:${w};font-display:block;src:url(data:font/woff2;base64,${fs.readFileSync(path.join(__dirname,'font',f+'.woff2')).toString('base64')}) format("woff2")}\n`;
 const S=(n,t,x,temp,open,f)=>({n,t,x,temp,open,f});
 const STYLES={
+jura:S('쥐라 화이트','W',[4,0,5,1],'12~14℃','30분 전에 열기, 너무 차지 않게',['숙성 콩테 치즈','로스트 치킨과 모렐 버섯','호두','송아지 크림 스튜']),
+tba:S('귀부 리슬링','D',[4,0,5,5],'8~10℃','작은 잔에 차갑게, 조금씩',['로크포르 치즈','살구 타르트','푸아그라','크렘 브륄레']),
 bdx:S('보르도 레드','R',[3,3,3,1],'16~18℃','바로 마시거나 30분 전에 열기',['소고기 스튜','떡갈비','미트소스 스파게티','카망베르 치즈']),
 bdxw:S('보르도 화이트','W',[4,0,4,1],'10~12℃','10분 전에 꺼내기',['랍스터 구이','광어 버터구이','가리비 관자','염소 치즈']),
 mer:S('캘리포니아식 메를로','R',[4,3,3,1],'16~18℃','30분 전에 열기',['오리 가슴살 구이','버섯 피자','소고기 미트볼','카망베르 치즈']),
@@ -57,9 +59,9 @@ for(const k in STYLES){delete STYLES[k].x;delete STYLES[k].t}for(const k in SRC)
 for(const w of W){const u=new Set();w.p=w.p.filter(p=>{const k=p.slice(0,3).join();return u.has(k)?false:u.add(k)})}
 for(const id in P)if(!W.some(w=>w.id===id))throw Error('모르는 와인 '+id);
 module.exports={W,SRC,VINT};
-const VER='1.6';
+const VER='1.7';
 const js=`const VER='${VER}';\nconst WINES=${JSON.stringify(W)};\nconst SRC=${JSON.stringify(SRC)};\nconst VINT=${JSON.stringify(VINT)};\nconst STYLES=${JSON.stringify(STYLES)};\n${rd('study.js')}\n${rd('art.js')}\n${rd('app.js')}`.replace(/<\/script/g,'<\\/script');
-const html=`<!DOCTYPE html>\n<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>나만의 와인 백과사전</title><meta name="claude:search" content="와인 350여 종의 국내·면세·해외 가격 그래프, 맛 등급, 안주, 빈티지와 와인 공부 페이지"><meta name="format-detection" content="telephone=no"><style>\n${font('Pre','ui','45 920')}${font('Buri','title','700')}${rd('design.css')}\n</style></head><body><main id="app"></main><nav aria-label="메뉴"><div></div></nav><div id="toast" role="status"></div><script>\n${js}\n</script></body></html>`;
+const html=`<!DOCTYPE html>\n<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>나만의 와인 백과사전</title><meta name="claude:search" content="와인 470여 종의 국내·면세·해외 가격 그래프, 맛 등급, 안주, 빈티지와 와인 공부 페이지"><meta name="format-detection" content="telephone=no"><style>\n${font('Pre','ui','45 920')}${font('Buri','title','700')}${rd('design.css')}\n</style></head><body><main id="app"></main><nav aria-label="메뉴"><div></div></nav><div id="toast" role="status"></div><script>\n${js}\n</script></body></html>`;
 // 앱 파일은 out/web에 만들고, 저장소 폴더라면 맨 위 폴더에도 바로 덮어씁니다
 const out=path.join(__dirname,'../out'),web=path.join(out,'web');fs.mkdirSync(web,{recursive:true});fs.writeFileSync(path.join(out,'index.html'),html);
 /* 웹앱용: 홈 화면에 추가할 수 있고 스스로 업데이트되는 같은 화면 */

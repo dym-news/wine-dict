@@ -369,3 +369,160 @@ arana dx:16/99,110~라_리오하_알타
 rioja904 dx:189~라_리오하_알타
 rioja890 dx:430~라_리오하_알타
 winston dx:18/424.9,439,18/429~윈스턴_처칠
+petrus idm:05/4382,18/3856,82/3255,90/2942 idn:00/4780,20/3774,18/3397,15/3271,19/3271,98/3145,01/2516,13/2516,96/2139,88/2076,80/1950 ida:08/2453,07/2390,94/2076,86/1887,78/1447 wb26:4288 wb25:4325
+hautbrion ssg:90/4670 ida:89/1887,05/805,90/793,09/642 idm:89/1753
+lafite ida:95/1246,10/818,16/726,05/704,22/692,20/528,71/528,15/516 idm:90/658,19/591 wb26:898 wb25:899
+margaux ida:05/1132,16/579,85/491 idn:00/805 wb26:754
+latour ida:05/742,04/503 idm:82/1753,10/1043 idn:05/793,03/704 wb26:805 wb25:783
+mouton ida:09/617,20/591 i2312:45/11205
+yquem ida:01/642 idn:47/2478,35/1389,75/762,83/409
+cheval ida:06/528 idm:10/1102 idn:19/830 wb26:736
+ausone idn:05/931,16/562 wb26:751
+angelus idm:09/435
+figeac idn:66/535
+rayas ida:95/1510,16/1460,10/1189,05/1107,06/963,11/931 idm:05/1214,10/1189,00/1039,06/1002,01/1002,13/939,12/933 idn:90/3019,89/2155,98/1447,15/1321,10/1195,12/1015,14/944
+salon ida:96/1233,12/1132,07/931 idm:96/1331,02/1164 idn:66/6290,99/1271,12/1069,04/1025,07/1006
+masseto ida:06/855 idn:08/818,96/717 wt22:954
+monfortino idn:13/805 wt22:1309
+unico ida:96/528 idm:53/568
+opus idm:19/432 idn:87/491
+screaming idm:11/2128 i2401:92/11250 wn25:3840 wu22:5010
+domp idm:82/613 idn:59/4403,85/516,88/440,75/440 dx:10/629,15/380,17/319,18/360~돔_페리뇽
+cristal idn:69/1006,02/805
+celestins idn:95/517
+hommage idm:90/939
+mouline idn:88/805 gu26:90/770 gu25:78/3005
+landonne gu26:90/910
+romaneeconti ida:15/20380,20/17109,14/15977,89/12454 idm:12/18780,02/16151 ws25:23558 i2308:15/22912 i2209:10/26164 i2204:15/31620
+latache ida:16/4969,11/4529,17/4403 idm:06/4820,14/4695,13/4257,73/3553 idn:16/4780,61/3774
+biondir wt25:608
+tildin wt25:516
+sassicaia idn:16/403
+grange cm26:21/1000
+drcmont ida:17/8177 idm:14/8514
+drcrich ida:10/4026,14/3271,16/3170,12/3145
+drcrsv ida:10/3648,22/3422 idm:14/2917,12/2880
+drcge ida:05/3145 idm:05/3380
+drcduv idn:99/2390
+leroymus i2505:06/25416 i2205:06/34100 ws25:52823
+leroychamb ws25:15024
+leroybm idn:12/3774,11/3271
+leroycomb idm:13/3756
+davcriots idm:11/17152 i2202:05/24552 ws25:21736
+davchev i2203:13/23188 ws25:22830
+davbat ws25:22202
+davmazis ws25:12028
+davbm idm:09/7762
+davpul idm:14/5884
+davmeu idn:08/5284
+davmac ida:09/3648 idm:05/4257
+davali idm:14/2880
+roumus ida:95/15977 idn:89/15599,87/7422 ws25:18507
+rouamo ida:95/4718,91/3774,92/3397 idn:88/6038,89/3522
+roubm ida:85/3522,90/3397 idn:88/5032
+rouscham idm:19/3130 idn:87/2642
+rouscsj idn:85/2642
+jayercp ida:91/9435
+jayervr ida:94/5913
+jayernsg ida:90/4227
+meocp ida:10/3145
+lblarom ida:04/3145
+ponsotcr idn:85/6919
+ponsotcsd idn:85/6416
+truchotcr ida:02/5284 idn:99/4655,05/3648
+truchotcc idm:05/4269,05/4132 idn:03/2390
+dujacech ida:90/3648
+cochecc ida:00/3522,01/3334 idm:15/4382,15/4006,11/4006
+cocheper idn:07/2768,12/2642,13/2390
+lefmont i2503:10/14273 ws25:19098
+lefbat ssg:00/3700
+lafonmont idn:06/2453
+perrotch dx:18/2990~샹베르탱
+perrotfu dx:1840~뮈지니
+dugatcc dx:20/1335~샹베르탱
+vogue dx:20/1050~뮈지니
+grofamo dx:22/1744,24/1608~뮈지니
+grofbm dx:21/1231~뮈지니
+boilchev dx:18/2590~몽라셰_그랑_크뤼
+lepin wb26:3657 wb25:3758
+lafleur ida:04/541,01/528,02/453 idn:95/608 wb25:1048
+evangile idm:09/701
+hbblanc wb26:958 wb25:943
+angelusho wb26:1771 wb25:1886
+sauteloup wb26:2186 wb25:2469
+lplalique wb25:1921
+chaveherm ida:90/981 idm:90/939 idn:91/2264,90/1510,85/1006,00/453
+cathelin i2206:03/7936 i1806:09/12652
+lachapelle idn:78/1761 i1605:61/13319
+jametcb ida:90/1635 idn:88/981,88/726,99/881 i2206:90/1798
+turque gu26:88/701 idn:89/944,91/704 i2206:91/744
+gentaz idm:89/1941 i2206:80/2418
+versetc idm:85/1127 i2206:87/644
+gonon idm:09/1340 i2206:06/1364
+trollat idn:05/956 i2206:79/1674
+overchar ida:17/956,03/692,98/604 idm:14/551 idn:16/579
+oversav ida:98/883,97/764,04/755 idm:98/689
+overpou ida:15/692
+overvj idn:89/1409
+kagami ida:18/855 idm:18/826
+ganevat idn:10/717,07/566
+huet ida:47/503
+krugmesnil dx:09/3200~크룩 ida:85/2768,02/1573 idm:06/1440 idn:85/3019
+krugamb dx:06/5990~크룩 idn:98/2667 wc26:3473
+krugpc idn:881
+selmil ida:03/1384,10/1258 idn:98/1573 wc26:2265
+selsub dx:2800~셀로스 ida:818
+selrose dx:2897~셀로스
+selexq ida:893
+selcote idn:692
+dpp2 dx:1200,02/980,04/850,06/899~돔_페리뇽
+dpp3 dx:6990~돔_페리뇽 wc26:4436
+dpoeno idm:76/2316
+dpoenor wc26:2599
+crisvin wc26:2102
+girargonne wc26:2214
+collinenf idn:818,636
+soldera dx:20/1600~솔데라 idm:06/1014 idn:19/856,18/818 wt22:1093
+crichet idm:01/1002,06/814 wt25:1160 wt22:979
+cappellano ida:13/755,14/503 idn:19/761,14/591 wt25:845 wt22:920
+rinaldibr wt25:728 wt22:838
+giacasili idm:04/601 wt25:472
+giacvill wt25:621
+granbussia wt25:617
+roagnapira wt22:731
+stella ida:10/629
+terrenere idn:10/528
+miani wt22:671
+harlan dx:20/4900,19/3900,12/4900~할란 wn25:1624 wu22:1476
+maiden dx:2700~할란
+sesb wn25:3470 wu22:6189
+ghostprem wn25:6000
+ghostspec wn25:4154 wu22:4222
+realmabs wn25:1299 wu22:1255
+scarecrow wu22:949
+promontory wu22:867
+schraderos wu22:832
+macdonald wu22:782
+kongsjudge wu22:894
+marcassin wu22:707
+bryant wu22:659
+sqnelev ida:15/543 idm:15/601,09/451
+sqnstock wu22:1282
+egontba wr26:13610 ws25:13681 i1803:76/12160
+egonba wr26:6460
+egoneis wr26:3773
+prumtba wr26:5258
+prumgtba wr26:5100
+molitortba wr26:4808
+kebtba wr26:2930
+gmax wr26:2345
+donntba wr26:1933
+ermita vx:20/1046.95
+tesolm vx:1161.76
+barcavelha idm:65/1127
+nacional idn:01/604
+ringland ida:16/503
+bin180 cm26:21/1180
+krugvint dx:00/1650,11/814~크룩 ida:04/531 idm:08/476
+hillgrace cm26:22/1100
+viettivil dx:16/1299~바롤로_리제르바

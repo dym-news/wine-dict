@@ -14,7 +14,7 @@ function glass(t,cls=''){
 }
 /* 병 모양: 보르도(어깨 각짐), 부르고뉴(어깨 완만), 샴페인, 리슬링(길쭉함). 스타일을 나타내는 그림입니다 */
 const BOTTLE={B:'M10 3h6v19c0 5 6 5 6 12v42a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V34c0-7 6-7 6-12z',G:'M10 3h6v15c0 10 7 15 7 27v31a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V45c0-12 7-17 7-27z',C:'M9.5 4h7v13c0 11 7.5 15 7.5 28v31a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V45c0-13 7.5-17 7.5-28z',R:'M10.5 3h5v12c0 13 5.5 19 5.5 32v29a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V47c0-13 5.5-19 5.5-32z'};
-const SHAPE={burR:'G',newpn:'G',burW:'G',chab:'G',syr:'G',srhone:'G',rose:'G',champ:'C',cava:'C',mosc:'C',swsp:'C',ries:'R',ice:'R'};
+const SHAPE={burR:'G',newpn:'G',burW:'G',chab:'G',syr:'G',srhone:'G',rose:'G',champ:'C',cava:'C',mosc:'C',swsp:'C',ries:'R',ice:'R',tba:'R',jura:'G'};
 function bottle(w){const s=SHAPE[w.st]||'B',ch=s==='C',x={B:4,G:3,C:2,R:5}[s],W=26-2*x;
   return`<svg class="bt-i t${w.t}" viewBox="0 0 26 80" aria-hidden="true"><path class="g" d="${BOTTLE[s]}"/><path class="c" d="${ch?'M9.2 4a1.5 1.5 0 0 1 1.5-1.5h4.6A1.5 1.5 0 0 1 16.8 4L16.6 19l-3.6 3-3.6-3z':s==='R'?'M10.5 3h5v11h-5z':'M10 3h6v13h-6z'}"/><rect class="lb" x="${x+1.6}" y="47" width="${W-3.2}" height="20" rx=".8"/><path class="ln" d="M${x+4} 53.5h${W-8}M${x+6} 57h${W-12}M${x+5} 62.5h${W-10}"/><path class="hl" d="M${x+2} 46v-6q0-4 1.5-7v13zM${x+2} 69h1.5v7h-1.5z"/></svg>`}
 /* 포도송이: 묵직한 품종일수록 진한 색 */

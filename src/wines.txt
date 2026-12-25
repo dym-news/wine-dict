@@ -296,6 +296,61 @@ troplong|샤또 트로플롱 몽도|Château Troplong Mondot|bdxR|프랑스|보�
 rioja890|라 리오하 알타 그란 레세르바 890|La Rioja Alta Gran Reserva 890|rioja|스페인|리오하 알타|템프라니요 중심|rioja|양조장 설립 해인 1890년을 기념하는 최상위 와인. 아주 오래 숙성해 비단처럼 곱습니다.|한우 안심;트러플 리소토|라리오하알타 890|3,3,4,
 winston|폴 로저 퀴베 서 윈스턴 처칠|Pol Roger Cuvée Sir Winston Churchill|champ|프랑스|샹파뉴 에페르네|피노 누아, 샤르도네|champ|폴 로저를 평생 즐긴 처칠을 기려 만든 최상위 샴페인. 힘 있고 풍부한 스타일입니다.|랍스터 구이;숙성 콩테 치즈|처칠샴페인 윈스턴처칠|4,0,4,
 #4
+angelus|샤또 앙젤뤼스|Château Angélus|bdxR|프랑스|보르도 생테밀리옹|메를로, 카베르네 프랑|right|금색 종 라벨로 007 영화에도 등장했습니다.|한우 등심;양갈비|앙젤루스 안젤루스 종|5,4,3,|2005·2009·2010년산이 유명
+pavie|샤또 파비|Château Pavie|bdxR|프랑스|보르도 생테밀리옹|메를로, 카베르네 프랑, 카베르네 소비뇽|right|생테밀리옹 최고 등급(A). 진하고 힘 있는 스타일입니다.|토마호크 스테이크;블루 치즈|빠비 1등급A|5,5,3,|2000·2005·2009·2010년산이 유명
+figeac|샤또 피작|Château Figeac|bdxR|프랑스|보르도 생테밀리옹|카베르네 소비뇽, 카베르네 프랑, 메를로|right|2022년에 최고 등급(A)으로 승격. 오른쪽 강변인데 카베르네 비율이 높습니다.|양갈비;안심 스테이크|피자크 1등급A|4,4,3,
+lalande|샤또 피숑 롱그빌 콩테스 드 라랑드|Château Pichon Longueville Comtesse de Lalande|bdxL|프랑스|보르도 포이약|카베르네 소비뇽, 메를로|medoc|포이약 2등급. 포이약 중 부드럽고 우아한 편입니다.|오리 구이;안심 스테이크|피숑랄랑드 콩테스 2등급|4,4,3,|1982·1996·2016년산이 유명
+cos|샤또 코스 데스투르넬|Château Cos d'Estournel|bdxL|프랑스|보르도 생 테스테프|카베르네 소비뇽, 메를로|medoc|동양풍 탑이 있는 2등급. 향신료 향이 이국적입니다.|후추 스테이크;양고기 커리|꼬스데스뚜르넬 2등급|5,5,3,|2003·2009·2010·2016년산이 유명
+petitmouton|르 프티 무통|Le Petit Mouton de Mouton Rothschild|bdxL|프랑스|보르도 포이약|카베르네 소비뇽, 메를로|medoc|무통 로칠드의 세컨드 와인입니다.|양갈비;한우 채끝|쁘띠무통 세컨드|
+palmer|샤또 팔머|Château Palmer|bdxL|프랑스|보르도 마고|메를로, 카베르네 소비뇽|medoc|3등급이지만 1등급 바로 아래로 평가받습니다. 검은 라벨이 상징입니다.|오리 가슴살;송로버섯 리소토|빨메 팔메 3등급|4,4,3,|1961·1983·2005년산이 유명
+yquem|샤또 디켐|Château d'Yquem|saut|프랑스|보르도 소테른|세미용, 소비뇽 블랑|sautern|세계 최고의 스위트 와인. 소테른에서 유일한 특1등급입니다.|푸아그라;로크포르 치즈|디껨 이켐|5,0,4,5|2001년산이 전설로 꼽힘
+grosechezeaux|그로 프레르 에 쇠르 에셰조|Gros Frère et Sœur Échezeaux Grand Cru|burR|프랑스|부르고뉴 플라제 에셰조|피노 누아|nuits|그랑 크뤼 중에서는 비교적 접근하기 쉬운 밭입니다.|오리 가슴살;버섯 크림 치킨|에세조 그로|3,3,4,
+grosvougeot|그로 프레르 에 쇠르 클로 드 부조 뮈지니|Gros Frère et Sœur Clos Vougeot Musigni Grand Cru|burR|프랑스|부르고뉴 부조|피노 누아|nuits|수도원 담장 안의 유명한 그랑 크뤼. 위쪽 좋은 자리의 포도로 만듭니다.|소고기 부르기뇽;오리 콩피|끌로드부조 그로|4,3,4,
+landonne|기갈 라 랑돈 코트 로티|E. Guigal La Landonne Côte-Rôtie|syr|프랑스|론 코트 로티|시라|nrhone|'라라라' 3형제 중 가장 힘 있고 단단합니다. 42개월 오크 숙성합니다.|양갈비;숙성 스테이크|라랑돈 라라라|5,5,3,|1999·2003·2009·2015년산이 유명
+mouline|기갈 라 물린 코트 로티|E. Guigal La Mouline Côte-Rôtie|syr|프랑스|론 코트 로티|시라, 비오니에|nrhone|'라라라' 3형제 중 가장 향기롭고 부드럽습니다. 비오니에를 섞습니다.|오리 가슴살;양고기 허브구이|라물린 라라라|4,4,3,|1978·1999·2003·2009년산이 유명
+dacapo|도멘 뒤 페고 퀴베 다 카포|Domaine du Pégau Cuvée da Capo|srhone|프랑스|론 샤토네프 뒤 파프|그르나슈 중심|srhone|좋은 해에만 만드는 아주 진한 샤토네프 뒤 파프입니다.|양고기 스튜;멧돼지 찜|페고 뻬고|5,4,2,|2003·2007·2010·2016년산이 유명
+celestins|앙리 보노 레제르브 데 셀레스탱|Henri Bonneau Réserve des Célestins|srhone|프랑스|론 샤토네프 뒤 파프|그르나슈 중심|srhone|오래된 통에서 오랫동안 숙성하는 전설적인 전통파입니다.|소꼬리찜;송로버섯 오믈렛|셀레스땅 앙리보노|5,4,3,|1990·1998·2010년산이 유명
+francia|자코모 콘테르노 바롤로 프란치아|Giacomo Conterno Barolo Francia|neb|이탈리아|피에몬테 세라룽가 달바|네비올로|barolo|몬포르티노와 같은 밭의 포도로 만드는 형제 와인입니다.|소갈비찜;카스텔마뇨 치즈|프란치아 지아코모콘테르노|5,5,4,
+sassicaia|사시카이아|Sassicaia (Tenuta San Guido)|stosc|이탈리아|토스카나 볼게리|카베르네 소비뇽, 카베르네 프랑|bolgheri|슈퍼 투스칸의 시조. 자기 이름의 원산지(DOC)를 가진 유일한 단일 와인입니다.|양갈비 허브구이;한우 안심|사시까이아 싸시까이아|4,4,4,|1985·2016·2021년산이 특히 유명(2015년산은 Wine Spectator 2018년 1위)
+solaia|솔라이아|Solaia (Antinori)|stosc|이탈리아|토스카나 키안티 클라시코|카베르네 소비뇽, 산지오베제, 카베르네 프랑|chianti|티냐넬로 바로 옆 밭의 안티노리 최고급 와인. 면세 할인가가 눈에 띕니다.|티본 스테이크;한우 등심|쏠라이아|5,4,3,|1997년산이 Wine Spectator 2000년 올해의 와인 1위
+gajabb|가야 바르바레스코|Gaja Barbaresco|neb|이탈리아|피에몬테 바르바레스코|네비올로|barolo|바르바레스코를 세계에 알린 안젤로 가야의 대표 와인입니다.|한우 안심;트러플 타야린|안젤로가야|4,4,4,
+falletto|브루노 자코사 바롤로 팔레토|Bruno Giacosa Barolo Falletto|neb|이탈리아|피에몬테 세라룽가 달바|네비올로|barolo|전통파 거장의 단독 소유 밭 바롤로. 특별한 해의 리제르바는 붉은 라벨입니다.|소고기 와인찜;파르미지아노 레지아노|지아코사 팔레또|4,5,4,
+cerretalto|카사노바 디 네리 체레탈토|Casanova di Neri Cerretalto Brunello|bru|이탈리아|토스카나 몬탈치노|산지오베제|brunello|붉은 자갈땅 단일 밭의 최고급 브루넬로입니다.|양갈비;숙성 페코리노 치즈|체레딸토 네리|5,5,4,|2010·2016년산이 유명
+opus|오퍼스 원|Opus One|cab|미국|나파 밸리 오크빌|카베르네 소비뇽, 메를로, 카베르네 프랑 등|napa|로버트 몬다비와 무통 로칠드의 합작. 국내 최고 인기 나파 와인입니다.|한우 꽃등심;양갈비 구이|오퍼스원 오푸스원|5,4,3,|2013·2018·2019년산이 유명
+hillside|셰이퍼 힐사이드 셀렉트|Shafer Hillside Select Cabernet Sauvignon|cab|미국|나파 밸리 스택스 립|카베르네 소비뇽|napa|스택스 립 언덕 밭의 카베르네 100%. 진하면서 매끄럽습니다.|립아이 스테이크;양갈비|쉐이퍼힐사이드|5,4,3,|2001·2002·2010·2012년산이 유명
+heitz|하이츠 셀라 마르타스 빈야드|Heitz Cellar Martha's Vineyard Cabernet Sauvignon|cab|미국|나파 밸리 오크빌|카베르네 소비뇽|napa|유칼립투스와 민트 향으로 유명한 나파 최초의 스타 단일 밭입니다.|양갈비 민트 소스;숙성 등심|헤이츠 마르따스|4,4,3,|1968·1974년산이 전설로 꼽힘
+cask23|스택스 립 와인 셀라 캐스크 23|Stag's Leap Wine Cellars Cask 23|cab|미국|나파 밸리 스택스 립|카베르네 소비뇽|napa|S.L.V.와 페이(FAY) 두 밭의 가장 좋은 포도를 합친 와인입니다.|안심 스테이크;양고기 구이|스택스립 CASK23|4,4,3,
+chadwick|비녜도 채드윅|Viñedo Chadwick|chcab|칠레|마이포 푸엔테 알토|카베르네 소비뇽|chile|옛 폴로 경기장에 만든 밭. 2004년 베를린 시음회에서 보르도 1등급을 이겼습니다.|한우 등심;양갈비|채드윅 베를린시음회|4,4,3,|2000년산(베를린 시음회 1위), 2014년산(James Suckling 100점)
+taita|몬테스 타이타|Montes Taita|chcab|칠레|콜차구아 마르치구에|카베르네 소비뇽 중심|chile|몬테스의 최상위 와인. 특별한 해에만 만듭니다.|토마호크 스테이크;소갈비찜|몬테스타이따|5,5,3,
+unico|베가 시실리아 우니코|Vega Sicilia Único|ribera|스페인|리베라 델 두에로|템프라니요, 카베르네 소비뇽|ribera|스페인의 전설. 약 10년을 숙성한 뒤 출시합니다.|새끼양 통구이;하몽 이베리코 데 베요타|우니꼬 베가시실리아|4,4,4,|1962·1970·1994·2004·2010년산이 유명
+egonm|에곤 뮐러 샤르츠호프베르거 카비네트|Egon Müller Scharzhofberger Riesling Kabinett|ries|독일|모젤 자르|리슬링|riesling|독일 리슬링의 최고 명가. 도수가 낮고 단맛과 신맛의 균형이 뛰어납니다.|매콤한 태국 새우 요리;간장게장|에곤뮐러 카비넷|1,0,5,3
+dalforno|달 포르노 로마노 아마로네|Dal Forno Romano Amarone della Valpolicella Monte Lodoletta|ama|이탈리아|베네토 발폴리첼라|코르비나, 론디넬라 등|-|아마로네의 최고봉으로 꼽히는 생산자. 농도와 힘이 압도적이라 오래 묵혀 마십니다.|토마호크 스테이크;블루 치즈|달포르노 발폴리첼라|5,5,4,2
+celebris|고세 셀레브리 블랑 드 블랑|Gosset Celebris Blanc de Blancs|champ|프랑스|샹파뉴 에페르네|샤르도네|champ|고세의 최상위 라인. 샤르도네만으로 만들어 감귤과 미네랄 느낌이 길게 이어집니다.|랍스터 버터구이;생굴|고쎄 셀레브리스|
+aob|아르망 드 브리냑 브뤼 골드|Armand de Brignac Brut Gold|champ|프랑스|샹파뉴 랭스 산지|피노 누아, 샤르도네, 피노 뫼니에|champ|금색 병에 스페이드 에이스 장식이 붙어 '에이스 오브 스페이드'로 불립니다. 제이지의 샴페인으로 유명합니다.|캐비아 카나페;프라이드 치킨|아르망디 아르망드브리냑 에이스오브스페이드 제이지|
+cortonch|루이 라투르 코르통 샤를마뉴|Louis Latour Corton-Charlemagne Grand Cru|burW|프랑스|부르고뉴 코트 드 본|샤르도네|bwhite|샤를마뉴 대제의 이름을 딴 그랑 크뤼 화이트. 루이 라투르는 이 밭의 큰 소유자입니다.|랍스터 버터구이;트러플 크림 리소토|루이라뚜르 꼬르똥샤를마뉴|5,0,4,
+hommage|보카스텔 오마주 아 자크 페랭|Château de Beaucastel Hommage à Jacques Perrin|srhone|프랑스|남부 론|무르베드르 중심|srhone|뛰어난 해에만 소량 만드는 보카스텔의 최상위 와인. 송로와 가죽 향이 웅장합니다.|트러플 소고기 요리;양고기 스튜|오마쥬 자끄뻬랭 샤또네프뒤빠쁘|5,4,3,
+mission|샤또 라 미시옹 오 브리옹|Château La Mission Haut-Brion|bdxL|프랑스|보르도 페삭 레오냥|카베르네 소비뇽, 메를로|medoc|오 브리옹과 길 하나를 사이에 둔 형제 샤또. 훈연과 검은 과일 향이 웅장합니다.|한우 안심 스테이크;트러플 소고기 요리|라미숑오브리옹 라미시옹|
+lafleur|샤토 라플뢰르|Château Lafleur|bdxR|프랑스|보르도 포므롤|카베르네 프랑, 메를로|right|페트뤼스 옆의 작은 밭. 제비꽃과 감초 향의 깊이로 수집가들이 아끼며, 2025년산부터 원산지 표시를 떠나기로 했습니다.|양갈비 허브구이;한우 안심|라플레르 lafleur|4,4,4,|1982·1990·2000·2005·2010년산이 특히 유명
+overchar|메종 피에르 오베르누아 아르부아 푸피앙 샤르도네|Maison Pierre Overnoy (Houillon) Arbois Pupillin Chardonnay|jura|프랑스|쥐라 아르부아 푸피앙|샤르도네|-|내추럴 와인의 대부로 불리는 오베르누아의 화이트. 이산화황 없이 오래 숙성합니다.|숙성 콩테 치즈;로스트 치킨과 모렐 버섯|오베르누아 우이용 내추럴 overnoy houillon|4,0,5,
+overpou|메종 피에르 오베르누아 아르부아 푸피앙 풀사르|Maison Pierre Overnoy (Houillon) Arbois Pupillin Poulsard|burR|프랑스|쥐라 아르부아 푸피앙|풀사르(플루사르)|-|로제처럼 옅은 색의 쥐라 레드. 붉은 열매와 흙 향이 가볍고도 깊습니다.|샤퀴테리;로스트 치킨;훈제 오리|오베르누아 뿔사르 플루사르 내추럴 overnoy|1,1,4,
+ganevat|가느바 레 비뉴 드 몽 페르|Domaine Ganevat Les Vignes de Mon Père|jura|프랑스|쥐라 코트 뒤 쥐라|사바냥|-|'아버지의 포도밭'이라는 뜻. 10년 넘게 통에서 숙성한 사바냥으로 부르고뉴 특급에 견줍니다.|숙성 콩테 치즈;랍스터 버터구이|갸느바 가네바 내추럴 ganevat|4,0,5,
+huet|위에 부브레 르 오 리외|Domaine Huet Vouvray Le Haut-Lieu Moelleux|saut|프랑스|루아르 부브레|슈냉 블랑|-|슈냉 블랑으로 만드는 달콤한 와인의 명가. 1947년산은 루아르 역사상 최고로 꼽힙니다.|푸아그라;로크포르 치즈;사과 타르트|위에 오리우 부브레 huet vouvray|4,0,5,4|1921·1945·1947·1959·1989·1990년산이 특히 유명
+selcote|자크 셀로스 라 코트 파롱|Jacques Selosse Aÿ La Côte Faron|champ|프랑스|샹파뉴 아이|피노 누아|champ|셀로스가 마을별로 나눠 만드는 단일 밭 시리즈 중 하나. 피노 누아의 힘이 느껴집니다.|오리 가슴살 구이;숙성 콩테 치즈|쟈크셀로스 꼬뜨파롱 selosse|5,0,5,
+dpp2|돔 페리뇽 P2|Dom Pérignon P2 Plénitude 2|champ|프랑스|샹파뉴 에페르네|피노 누아, 샤르도네|champ|15년 안팎 효모와 함께 숙성해 다시 내놓는 돔 페리뇽. 일반판보다 깊고 고소합니다.|캐비아;랍스터 버터구이;트러플 요리|동페리뇽 플레니튀드 피투 dom perignon|4,0,5,|1996·1998·2002·2004년산이 특히 유명
+giacasili|브루노 자코사 바르바레스코 아질리 리제르바|Bruno Giacosa Barbaresco Asili Riserva|neb|이탈리아|피에몬테 바르바레스코|네비올로|barolo|붉은 라벨은 최고의 해에만 나오는 리제르바라는 표시입니다. 비단 같은 네비올로의 본보기입니다.|트러플 타야린 파스타;송아지 안심|브루노지아코사 아실리 레드라벨 giacosa|4,5,5,|1996·2001·2004·2007·2011·2014년산이 특히 유명
+giacvill|브루노 자코사 바롤로 빌레로|Bruno Giacosa Barolo Villero di Castiglione Falletto|neb|이탈리아|피에몬테 카스틸리오네 팔레토|네비올로|barolo|자코사가 사 온 포도로 만들던 옛 바롤로. 지금은 나오지 않아 오래된 병만 거래됩니다.|소고기 와인찜;숙성 파르미지아노 레지아노|브루노지아코사 빌레로 giacosa villero|4,5,5,|1978·1982·1989·1990·1996년산이 특히 유명
+granbussia|알도 콘테르노 바롤로 부시아 리제르바 그란부시아|Aldo Conterno Barolo Bussia Riserva Granbussia|neb|이탈리아|피에몬테 몬포르테 달바|네비올로|barolo|최고의 해에만 부시아의 세 밭을 섞어 만들고 10년 가까이 묵혀 내놓는 바롤로입니다.|소고기 와인찜;트러플 타야린 파스타|알도꼰테르노 그란부씨아 aldo conterno|4,5,5,|1989·1990·1996·2001·2005·2010년산이 특히 유명
+roagnapira|로아냐 바롤로 피라 리제르바|Roagna Barolo Pira Riserva|neb|이탈리아|피에몬테 카스틸리오네 팔레토|네비올로|barolo|로아냐가 혼자 가진 피라 밭의 리제르바. 몇 달에 걸친 긴 침용으로 뼈대가 단단합니다.|소고기 와인찜;숙성 파르미지아노 레지아노|로아냐 삐라 roagna|4,5,5,|2004·2006·2010년산이 특히 유명
+stella|스텔라 디 캄팔토 브루넬로 디 몬탈치노 리제르바|Stella di Campalto Brunello di Montalcino Riserva|bru|이탈리아|토스카나 몬탈치노|산지오베제|brunello|바이오다이나믹으로 가꾼 작은 밭의 브루넬로. 피노 누아처럼 섬세하다는 평을 받습니다.|티본 스테이크;오리 라구 파스타|스텔라디깜빨토 브루넬로 stella campalto|3,4,5,|2010·2012·2015·2016년산이 특히 유명
+terrenere|테레 네레 프레필로세라|Tenuta delle Terre Nere Etna Rosso Prephylloxera La Vigna di Don Peppino|neb|이탈리아|시칠리아 에트나|네렐로 마스칼레제|-|필록세라 이전에 심은 130년 넘은 포도나무로 만드는 에트나 화산의 레드입니다.|참치 스테이크;양갈비 허브구이;페코리노 치즈|떼레네레 에트나로쏘 돈페피노 terre nere|3,4,4,|2010·2016·2019년산이 특히 유명
+miani|미아니 레포스코 비냐 칼바리|Miani Refosco Colli Orientali del Friuli Vigna Calvari|syr|이탈리아|프리울리 콜리 오리엔탈리|레포스코|-|토착 품종 레포스코로 만드는 컬트 와인. 나무 한 그루에서 아주 적게 수확해 진하게 만듭니다.|양갈비 허브구이;소고기 와인찜|미아니 레포스꼬 miani|4,4,4,
+marcassin|마르카생 이스테이트 샤르도네|Marcassin Vineyard Estate Chardonnay|burW|미국|소노마 코스트|샤르도네|sonomachard|유명 양조가 헬렌 털리의 와인. 회원에게만 팔며 꿀과 헤이즐넛 향이 진합니다.|랍스터 버터구이;크림 파스타|마카신 헬렌털리 marcassin|5,0,3,|2002·2007·2009·2012년산이 특히 유명
+bryant|브라이언트 패밀리 카베르네 소비뇽|Bryant Family Vineyard Cabernet Sauvignon|cab|미국|나파 밸리 프리처드 힐|카베르네 소비뇽|napa|1990년대 컬트 와인 붐을 이끈 이름. 1997년산은 만점을 받아 화제가 되었습니다.|립아이 스테이크;양갈비 허브구이|브라이언트패밀리 bryant|5,5,3,|1995·1997·2012·2013·2016년산이 특히 유명
+sqnelev|시네 쿠아 논 일레븐 컨페션스 시라|Sine Qua Non Eleven Confessions Vineyard Syrah|shz|미국|캘리포니아 센트럴 코스트|시라 중심|-|해마다 이름과 그림 라벨을 바꾸는 컬트 와인. 직접 가꾸는 밭의 시라를 아주 진하게 만듭니다.|바비큐 폭립;양갈비 허브구이;블루 치즈|씨네콰논 시네콰논 sqn|5,4,3,|2005·2009·2010·2012·2015년산이 특히 유명
+nacional|킨타 두 노발 나시오날 빈티지 포트|Quinta do Noval Nacional Vintage Port|ruby|포르투갈|도우루|토리가 나시오날, 토리가 프란카 등|-|접붙이지 않은 포도나무 한 구획에서 나오는 최고의 빈티지 포트. 1931년산은 전설로 통합니다.|스틸턴 블루 치즈;다크 초콜릿|낀따두노발 나쇼날 노발 noval|5,5,3,5|1931·1963·1994·1997·2011년산이 특히 유명
+ringland|크리스 링랜드 쉬라즈|Chris Ringland Dry Grown Barossa Shiraz|shz|호주|바로사 밸리|쉬라즈|barossa|100년 넘은 포도나무에서 한 해 천 병 안팎만 만드는 호주 컬트 쉬라즈의 대명사입니다.|바비큐 폭립;양갈비 허브구이;블루 치즈|크리스링란드 쓰리리버스 ringland|5,4,3,|1996·1998·2001·2002·2004년산이 특히 유명
+hillgrace|헨쉬키 힐 오브 그레이스|Henschke Hill of Grace Shiraz|shz|호주|에덴 밸리|쉬라즈|barossa|1860년대에 심은 쉬라즈 밭 하나로 만드는 와인. 그랜지와 함께 호주를 대표합니다.|양갈비 허브구이;후추 스테이크;숙성 체다 치즈|헨쉬케 힐오브그레이스 henschke|5,4,4,|1990·1996·1998·2002·2010·2012년산이 특히 유명
+#5
 lafite|샤또 라피트 로칠드|Château Lafite Rothschild|bdxL|프랑스|보르도 포이약|카베르네 소비뇽, 메를로|medoc|1등급 5대 샤또. 힘보다 우아함과 삼나무 향으로 유명합니다.|한우 안심 스테이크;양갈비 허브구이|라피드 라피트로쉴드 1등급 5대샤또|4,5,3,|1982·1996·2009·2010·2016년산이 특히 유명
 margaux|샤또 마고|Château Margaux|bdxL|프랑스|보르도 마고|카베르네 소비뇽, 메를로|medoc|1등급 5대 샤또. 제비꽃 향과 비단 같은 질감이 특징입니다.|오리 가슴살 구이;송아지 안심|마고 1등급 5대샤또|4,4,3,|1990·1996·2000·2015년산이 특히 유명
 latour|샤또 라투르|Château Latour|bdxL|프랑스|보르도 포이약|카베르네 소비뇽, 메를로|medoc|1등급 5대 샤또. 가장 힘 있고 오래가는 와인으로 꼽힙니다.|드라이에이징 등심;양갈비|라뚜르 1등급 5대샤또|5,5,3,|1961·1982·2003·2009·2010년산이 특히 유명
@@ -303,55 +358,128 @@ hautbrion|샤또 오 브리옹|Château Haut-Brion|bdxL|프랑스|보르도 페�
 mouton|샤또 무통 로칠드|Château Mouton Rothschild|bdxL|프랑스|보르도 포이약|카베르네 소비뇽, 메를로|medoc|매년 다른 화가가 라벨을 그립니다. 1973년에 2등급에서 1등급으로 승격했습니다.|한우 꽃등심;양고기 구이|무똥 무통로쉴드 1등급 5대샤또|5,4,3,|1945·1982·1986·2016년산이 특히 유명
 ausone|샤또 오존|Château Ausone|bdxR|프랑스|보르도 생테밀리옹|카베르네 프랑, 메를로|right|생산량이 아주 적은 생테밀리옹의 정상급 와인입니다.|안심 스테이크;트러플 요리|오존|4,4,3,|2000·2003·2005년산이 특히 유명
 cheval|샤또 슈발 블랑|Château Cheval Blanc|bdxR|프랑스|보르도 생테밀리옹|카베르네 프랑, 메를로|right|영화 '사이드웨이'에 나온 와인. 카베르네 프랑의 향이 화려합니다.|로스트 덕;송아지 구이|쉐발블랑 슈발블랑 사이드웨이|4,3,3,|1947·1990·2000·2010년산이 특히 유명
-angelus|샤또 앙젤뤼스|Château Angélus|bdxR|프랑스|보르도 생테밀리옹|메를로, 카베르네 프랑|right|금색 종 라벨로 007 영화에도 등장했습니다.|한우 등심;양갈비|앙젤루스 안젤루스 종|5,4,3,|2005·2009·2010년산이 유명
-pavie|샤또 파비|Château Pavie|bdxR|프랑스|보르도 생테밀리옹|메를로, 카베르네 프랑, 카베르네 소비뇽|right|생테밀리옹 최고 등급(A). 진하고 힘 있는 스타일입니다.|토마호크 스테이크;블루 치즈|빠비 1등급A|5,5,3,|2000·2005·2009·2010년산이 유명
-figeac|샤또 피작|Château Figeac|bdxR|프랑스|보르도 생테밀리옹|카베르네 소비뇽, 카베르네 프랑, 메를로|right|2022년에 최고 등급(A)으로 승격. 오른쪽 강변인데 카베르네 비율이 높습니다.|양갈비;안심 스테이크|피자크 1등급A|4,4,3,
 petrus|페트뤼스|Petrus|bdxR|프랑스|보르도 포므롤|메를로|right|메를로로 만드는 세계 최고가 와인 중 하나. 등급은 없지만 최고로 대접받습니다.|트러플 안심 스테이크;푸아그라|페트루스 뻬트뤼스|5,4,3,|1982·1989·1990·2000·2009·2010년산이 특히 유명
-lalande|샤또 피숑 롱그빌 콩테스 드 라랑드|Château Pichon Longueville Comtesse de Lalande|bdxL|프랑스|보르도 포이약|카베르네 소비뇽, 메를로|medoc|포이약 2등급. 포이약 중 부드럽고 우아한 편입니다.|오리 구이;안심 스테이크|피숑랄랑드 콩테스 2등급|4,4,3,|1982·1996·2016년산이 유명
-cos|샤또 코스 데스투르넬|Château Cos d'Estournel|bdxL|프랑스|보르도 생 테스테프|카베르네 소비뇽, 메를로|medoc|동양풍 탑이 있는 2등급. 향신료 향이 이국적입니다.|후추 스테이크;양고기 커리|꼬스데스뚜르넬 2등급|5,5,3,|2003·2009·2010·2016년산이 유명
-petitmouton|르 프티 무통|Le Petit Mouton de Mouton Rothschild|bdxL|프랑스|보르도 포이약|카베르네 소비뇽, 메를로|medoc|무통 로칠드의 세컨드 와인입니다.|양갈비;한우 채끝|쁘띠무통 세컨드|
-palmer|샤또 팔머|Château Palmer|bdxL|프랑스|보르도 마고|메를로, 카베르네 소비뇽|medoc|3등급이지만 1등급 바로 아래로 평가받습니다. 검은 라벨이 상징입니다.|오리 가슴살;송로버섯 리소토|빨메 팔메 3등급|4,4,3,|1961·1983·2005년산이 유명
-yquem|샤또 디켐|Château d'Yquem|saut|프랑스|보르도 소테른|세미용, 소비뇽 블랑|sautern|세계 최고의 스위트 와인. 소테른에서 유일한 특1등급입니다.|푸아그라;로크포르 치즈|디껨 이켐|5,0,4,5|2001년산이 전설로 꼽힘
 romaneeconti|로마네 콩티|Domaine de la Romanée-Conti Romanée-Conti|burR|프랑스|부르고뉴 본 로마네|피노 누아|nuits|1.8헥타르 단독 소유 밭에서 연 5천 병 안팎만 나오는 세계 최고가급 와인입니다.|트러플 닭구이;비둘기 구이|DRC 로마네꽁띠|3,3,4,|1945·1985·1990·1999·2005년산이 유명
 latache|라 타슈|Domaine de la Romanée-Conti La Tâche|burR|프랑스|부르고뉴 본 로마네|피노 누아|nuits|로마네 콩티와 같은 도멘이 단독 소유한 그랑 크뤼입니다.|오리 구이;송로버섯 요리|라타쉬 DRC|3,3,4,|1990·1999·2005년산이 유명
 richebourg|그로 프레르 에 쇠르 리쉬부르|Gros Frère et Sœur Richebourg Grand Cru|burR|프랑스|부르고뉴 본 로마네|피노 누아|nuits|본 로마네의 그랑 크뤼. 힘과 화려한 향을 함께 갖췄습니다.|메추리 구이;에푸아스 치즈|리쉬부르그 그로|4,3,4,
-grosechezeaux|그로 프레르 에 쇠르 에셰조|Gros Frère et Sœur Échezeaux Grand Cru|burR|프랑스|부르고뉴 플라제 에셰조|피노 누아|nuits|그랑 크뤼 중에서는 비교적 접근하기 쉬운 밭입니다.|오리 가슴살;버섯 크림 치킨|에세조 그로|3,3,4,
-grosvougeot|그로 프레르 에 쇠르 클로 드 부조 뮈지니|Gros Frère et Sœur Clos Vougeot Musigni Grand Cru|burR|프랑스|부르고뉴 부조|피노 누아|nuits|수도원 담장 안의 유명한 그랑 크뤼. 위쪽 좋은 자리의 포도로 만듭니다.|소고기 부르기뇽;오리 콩피|끌로드부조 그로|4,3,4,
 rayas|샤또 라야스 샤토네프 뒤 파프|Château Rayas Châteauneuf-du-Pape|srhone|프랑스|론 샤토네프 뒤 파프|그르나슈|srhone|그르나슈 100%로 피노 누아처럼 섬세합니다. 구하기 매우 어렵습니다.|트러플 요리;새끼양 구이|라야스|3,3,3,|1978·1990·1995·2005·2010년산이 유명
-landonne|기갈 라 랑돈 코트 로티|E. Guigal La Landonne Côte-Rôtie|syr|프랑스|론 코트 로티|시라|nrhone|'라라라' 3형제 중 가장 힘 있고 단단합니다. 42개월 오크 숙성합니다.|양갈비;숙성 스테이크|라랑돈 라라라|5,5,3,|1999·2003·2009·2015년산이 유명
-mouline|기갈 라 물린 코트 로티|E. Guigal La Mouline Côte-Rôtie|syr|프랑스|론 코트 로티|시라, 비오니에|nrhone|'라라라' 3형제 중 가장 향기롭고 부드럽습니다. 비오니에를 섞습니다.|오리 가슴살;양고기 허브구이|라물린 라라라|4,4,3,|1978·1999·2003·2009년산이 유명
-dacapo|도멘 뒤 페고 퀴베 다 카포|Domaine du Pégau Cuvée da Capo|srhone|프랑스|론 샤토네프 뒤 파프|그르나슈 중심|srhone|좋은 해에만 만드는 아주 진한 샤토네프 뒤 파프입니다.|양고기 스튜;멧돼지 찜|페고 뻬고|5,4,2,|2003·2007·2010·2016년산이 유명
-celestins|앙리 보노 레제르브 데 셀레스탱|Henri Bonneau Réserve des Célestins|srhone|프랑스|론 샤토네프 뒤 파프|그르나슈 중심|srhone|오래된 통에서 오랫동안 숙성하는 전설적인 전통파입니다.|소꼬리찜;송로버섯 오믈렛|셀레스땅 앙리보노|5,4,3,|1990·1998·2010년산이 유명
 salon|살롱 르 메닐 블랑 드 블랑|Salon Le Mesnil Blanc de Blancs|champ|프랑스|샹파뉴 르 메닐 쉬르 오제|샤르도네|champ|한 마을, 한 품종, 한 해로만 만드는 샴페인. 좋은 해에만 나옵니다.|캐비아;버터 가자미 구이|쌀롱|3,0,5,|1996·2002·2008년산이 유명
 selosse|자크 셀로스 이니셜|Jacques Selosse Initial Blanc de Blancs|champ|프랑스|샹파뉴 아비즈|샤르도네|champ|소규모 생산자 샴페인 붐을 일으킨 전설적 생산자. 산화된 견과류 향이 강합니다.|콩테 치즈;로스트 치킨|셀로쓰|5,0,5,
 monfortino|자코모 콘테르노 바롤로 몬포르티노 리제르바|Giacomo Conterno Barolo Riserva Monfortino|neb|이탈리아|피에몬테 세라룽가 달바|네비올로|barolo|바롤로의 정점으로 불리는 와인. 큰 나무통에서 아주 오래 숙성합니다.|소고기 와인찜;화이트 트러플 타야린|몬포르띠노 지아코모콘테르노|5,5,5,|2004·2010·2013·2014년산이 유명
-francia|자코모 콘테르노 바롤로 프란치아|Giacomo Conterno Barolo Francia|neb|이탈리아|피에몬테 세라룽가 달바|네비올로|barolo|몬포르티노와 같은 밭의 포도로 만드는 형제 와인입니다.|소갈비찜;카스텔마뇨 치즈|프란치아 지아코모콘테르노|5,5,4,
-sassicaia|사시카이아|Sassicaia (Tenuta San Guido)|stosc|이탈리아|토스카나 볼게리|카베르네 소비뇽, 카베르네 프랑|bolgheri|슈퍼 투스칸의 시조. 자기 이름의 원산지(DOC)를 가진 유일한 단일 와인입니다.|양갈비 허브구이;한우 안심|사시까이아 싸시까이아|4,4,4,|1985·2016·2021년산이 특히 유명(2015년산은 Wine Spectator 2018년 1위)
-solaia|솔라이아|Solaia (Antinori)|stosc|이탈리아|토스카나 키안티 클라시코|카베르네 소비뇽, 산지오베제, 카베르네 프랑|chianti|티냐넬로 바로 옆 밭의 안티노리 최고급 와인. 면세 할인가가 눈에 띕니다.|티본 스테이크;한우 등심|쏠라이아|5,4,3,|1997년산이 Wine Spectator 2000년 올해의 와인 1위
 masseto|마세토|Masseto|stosc|이탈리아|토스카나 볼게리|메를로|bolgheri|'이탈리아의 페트뤼스'로 불리는 메를로 와인입니다.|트러플 안심 스테이크;양고기 구이|마쎄토|5,4,3,|2001·2006·2010·2016년산이 유명
-gajabb|가야 바르바레스코|Gaja Barbaresco|neb|이탈리아|피에몬테 바르바레스코|네비올로|barolo|바르바레스코를 세계에 알린 안젤로 가야의 대표 와인입니다.|한우 안심;트러플 타야린|안젤로가야|4,4,4,
 tildin|가야 소리 틸딘|Gaja Sorì Tildìn|neb|이탈리아|피에몬테 바르바레스코|네비올로|barolo|가야의 단일 밭 3형제(소리 틸딘, 소리 산 로렌조, 코스타 루시) 중 하나입니다.|화이트 트러플 요리;숙성 스테이크|쏘리틸딘|5,5,4,
-falletto|브루노 자코사 바롤로 팔레토|Bruno Giacosa Barolo Falletto|neb|이탈리아|피에몬테 세라룽가 달바|네비올로|barolo|전통파 거장의 단독 소유 밭 바롤로. 특별한 해의 리제르바는 붉은 라벨입니다.|소고기 와인찜;파르미지아노 레지아노|지아코사 팔레또|4,5,4,
 biondir|비온디 산티 브루넬로 리제르바|Biondi-Santi Brunello di Montalcino Riserva|bru|이탈리아|토스카나 몬탈치노|산지오베제|brunello|좋은 해에만 오래된 나무의 포도로 만듭니다. 50년 이상 가기도 합니다.|멧돼지 스튜;티본 스테이크|비온디산띠리제르바|3,5,5,|1955·1964·1975·2010년산이 유명
-cerretalto|카사노바 디 네리 체레탈토|Casanova di Neri Cerretalto Brunello|bru|이탈리아|토스카나 몬탈치노|산지오베제|brunello|붉은 자갈땅 단일 밭의 최고급 브루넬로입니다.|양갈비;숙성 페코리노 치즈|체레딸토 네리|5,5,4,|2010·2016년산이 유명
-opus|오퍼스 원|Opus One|cab|미국|나파 밸리 오크빌|카베르네 소비뇽, 메를로, 카베르네 프랑 등|napa|로버트 몬다비와 무통 로칠드의 합작. 국내 최고 인기 나파 와인입니다.|한우 꽃등심;양갈비 구이|오퍼스원 오푸스원|5,4,3,|2013·2018·2019년산이 유명
 screaming|스크리밍 이글|Screaming Eagle Cabernet Sauvignon|cab|미국|나파 밸리 오크빌|카베르네 소비뇽|napa|회원 명단으로만 파는 나파 컬트 와인의 정점입니다.|드라이에이징 스테이크;와규 안심|스크리밍이글 컬트|5,4,3,|1992·1997·2007·2012년산이 유명
 hundred|헌드레드 에이커 카베르네 소비뇽|Hundred Acre Cabernet Sauvignon|cab|미국|나파 밸리|카베르네 소비뇽|napa|제이슨 우드브리지가 만드는 컬트 와인. 아주 진하고 화려합니다.|와규 스테이크;다크 초콜릿|헌드레드에이커 컬트|5,4,2,
-hillside|셰이퍼 힐사이드 셀렉트|Shafer Hillside Select Cabernet Sauvignon|cab|미국|나파 밸리 스택스 립|카베르네 소비뇽|napa|스택스 립 언덕 밭의 카베르네 100%. 진하면서 매끄럽습니다.|립아이 스테이크;양갈비|쉐이퍼힐사이드|5,4,3,|2001·2002·2010·2012년산이 유명
-heitz|하이츠 셀라 마르타스 빈야드|Heitz Cellar Martha's Vineyard Cabernet Sauvignon|cab|미국|나파 밸리 오크빌|카베르네 소비뇽|napa|유칼립투스와 민트 향으로 유명한 나파 최초의 스타 단일 밭입니다.|양갈비 민트 소스;숙성 등심|헤이츠 마르따스|4,4,3,|1968·1974년산이 전설로 꼽힘
-cask23|스택스 립 와인 셀라 캐스크 23|Stag's Leap Wine Cellars Cask 23|cab|미국|나파 밸리 스택스 립|카베르네 소비뇽|napa|S.L.V.와 페이(FAY) 두 밭의 가장 좋은 포도를 합친 와인입니다.|안심 스테이크;양고기 구이|스택스립 CASK23|4,4,3,
 grange|펜폴즈 그랜지|Penfolds Grange|shz|호주|남호주|쉬라즈 중심|barossa|호주를 대표하는 전설. 미국산 새 오크로 숙성해 수십 년 갑니다.|숙성 스테이크;양갈비 구이|그란지 펜폴드그랜지|5,5,3,1|1971·1986·1990·2008·2010년산이 유명
-chadwick|비녜도 채드윅|Viñedo Chadwick|chcab|칠레|마이포 푸엔테 알토|카베르네 소비뇽|chile|옛 폴로 경기장에 만든 밭. 2004년 베를린 시음회에서 보르도 1등급을 이겼습니다.|한우 등심;양갈비|채드윅 베를린시음회|4,4,3,|2000년산(베를린 시음회 1위), 2014년산(James Suckling 100점)
-taita|몬테스 타이타|Montes Taita|chcab|칠레|콜차구아 마르치구에|카베르네 소비뇽 중심|chile|몬테스의 최상위 와인. 특별한 해에만 만듭니다.|토마호크 스테이크;소갈비찜|몬테스타이따|5,5,3,
-unico|베가 시실리아 우니코|Vega Sicilia Único|ribera|스페인|리베라 델 두에로|템프라니요, 카베르네 소비뇽|ribera|스페인의 전설. 약 10년을 숙성한 뒤 출시합니다.|새끼양 통구이;하몽 이베리코 데 베요타|우니꼬 베가시실리아|4,4,4,|1962·1970·1994·2004·2010년산이 유명
 pingus|핑구스|Dominio de Pingus Pingus|ribera|스페인|리베라 델 두에로|템프라니요|ribera|1995년 첫 빈티지부터 화제가 된 스페인 최고가 와인 중 하나입니다.|숯불 양갈비;한우 채끝|도미니오핑구스|5,5,3,|1995·2004·2012·2014년산이 유명
-egonm|에곤 뮐러 샤르츠호프베르거 카비네트|Egon Müller Scharzhofberger Riesling Kabinett|ries|독일|모젤 자르|리슬링|riesling|독일 리슬링의 최고 명가. 도수가 낮고 단맛과 신맛의 균형이 뛰어납니다.|매콤한 태국 새우 요리;간장게장|에곤뮐러 카비넷|1,0,5,3
-dalforno|달 포르노 로마노 아마로네|Dal Forno Romano Amarone della Valpolicella Monte Lodoletta|ama|이탈리아|베네토 발폴리첼라|코르비나, 론디넬라 등|-|아마로네의 최고봉으로 꼽히는 생산자. 농도와 힘이 압도적이라 오래 묵혀 마십니다.|토마호크 스테이크;블루 치즈|달포르노 발폴리첼라|5,5,4,2
-celebris|고세 셀레브리 블랑 드 블랑|Gosset Celebris Blanc de Blancs|champ|프랑스|샹파뉴 에페르네|샤르도네|champ|고세의 최상위 라인. 샤르도네만으로 만들어 감귤과 미네랄 느낌이 길게 이어집니다.|랍스터 버터구이;생굴|고쎄 셀레브리스|
-aob|아르망 드 브리냑 브뤼 골드|Armand de Brignac Brut Gold|champ|프랑스|샹파뉴 랭스 산지|피노 누아, 샤르도네, 피노 뫼니에|champ|금색 병에 스페이드 에이스 장식이 붙어 '에이스 오브 스페이드'로 불립니다. 제이지의 샴페인으로 유명합니다.|캐비아 카나페;프라이드 치킨|아르망디 아르망드브리냑 에이스오브스페이드 제이지|
-cortonch|루이 라투르 코르통 샤를마뉴|Louis Latour Corton-Charlemagne Grand Cru|burW|프랑스|부르고뉴 코트 드 본|샤르도네|bwhite|샤를마뉴 대제의 이름을 딴 그랑 크뤼 화이트. 루이 라투르는 이 밭의 큰 소유자입니다.|랍스터 버터구이;트러플 크림 리소토|루이라뚜르 꼬르똥샤를마뉴|5,0,4,
 coche|코쉬 뒤리 뫼르소|Coche-Dury Meursault|burW|프랑스|부르고뉴 뫼르소|샤르도네|bwhite|전 세계 수집가가 찾는 화이트 부르고뉴의 전설. 성냥불과 레몬 향의 긴장감이 특징입니다.|랍스터 구이;넙치 버터구이|코슈뒤리 꼬쉬뒤리|4,0,5,
 lambrays|클로 데 랑브레|Domaine des Lambrays Clos des Lambrays Grand Cru|burR|프랑스|부르고뉴 모레 생 드니|피노 누아|nuits|모레 생 드니의 그랑 크뤼. 밭 거의 전부를 이 도멘이 가지고 있고 장미와 향신료 향이 우아합니다.|오리 가슴살 구이;트러플 닭 요리|끌로데람브레이 람브레|3,3,4,
 unicoesp|베가 시실리아 우니코 레세르바 에스페시알|Vega Sicilia Único Reserva Especial|ribera|스페인|리베라 델 두에로|템프라니요 중심|ribera|여러 해의 우니코를 섞어 만드는 특별판. 한 병에 세 빈티지가 담기는 것이 전통입니다.|한우 안심 스테이크;새끼양 구이|우니코스페셜 베가시실리아|4,4,4,
-hommage|보카스텔 오마주 아 자크 페랭|Château de Beaucastel Hommage à Jacques Perrin|srhone|프랑스|남부 론|무르베드르 중심|srhone|뛰어난 해에만 소량 만드는 보카스텔의 최상위 와인. 송로와 가죽 향이 웅장합니다.|트러플 소고기 요리;양고기 스튜|오마쥬 자끄뻬랭 샤또네프뒤빠쁘|5,4,3,
-mission|샤또 라 미시옹 오 브리옹|Château La Mission Haut-Brion|bdxL|프랑스|보르도 페삭 레오냥|카베르네 소비뇽, 메를로|medoc|오 브리옹과 길 하나를 사이에 둔 형제 샤또. 훈연과 검은 과일 향이 웅장합니다.|한우 안심 스테이크;트러플 소고기 요리|라미숑오브리옹 라미시옹|
+drcmont|DRC 몽라셰|Domaine de la Romanée-Conti Montrachet Grand Cru|burW|프랑스|부르고뉴 몽라셰|샤르도네|bwhite|로마네 콩티를 만드는 도멘의 대표 화이트. 꿀과 헤이즐넛 향이 짙고 세계에서 가장 비싼 화이트 가운데 하나입니다.|랍스터 버터구이;트러플 크림 리소토;숙성 콩테 치즈|로마네콩티 몽라쉐 디알씨 montrachet|5,0,4,|2010·2014·2017년산이 특히 유명
+drcrich|DRC 리쉬부르|Domaine de la Romanée-Conti Richebourg Grand Cru|burR|프랑스|부르고뉴 본 로마네|피노 누아|nuits|DRC 밭 중에서 살집이 풍부하고 힘이 있는 그랑 크뤼. 검붉은 과일과 향신료 향이 납니다.|비둘기 구이;한우 안심;트러플 파스타|로마네콩티 리슈부르 디알씨 richebourg|3,3,4,|1990·1999·2005·2010·2015년산이 특히 유명
+drcrsv|DRC 로마네 생 비방|Domaine de la Romanée-Conti Romanée-Saint-Vivant Grand Cru|burR|프랑스|부르고뉴 본 로마네|피노 누아|nuits|DRC 가운데 가장 섬세하고 향기로운 편. 장미와 붉은 과일 향이 길게 이어집니다.|오리 가슴살 구이;송아지 안심;버섯 리소토|로마네콩티 생비방 디알씨 rsv|2,2,4,|1999·2005·2010·2015년산이 특히 유명
+drcge|DRC 그랑 에세조|Domaine de la Romanée-Conti Grands-Échezeaux Grand Cru|burR|프랑스|부르고뉴 플라제 에세조|피노 누아|nuits|DRC 와인 중 단단하고 깊은 스타일. 어릴 때는 닫혀 있어 오래 묵힐수록 좋아집니다.|비둘기 구이;소고기 와인찜;에푸아스 치즈|로마네콩티 그랑에세죠 디알씨 echezeaux|3,3,4,|1990·1999·2005·2010년산이 특히 유명
+drcduv|DRC 본 로마네 뒤보 블로셰|Domaine de la Romanée-Conti Vosne-Romanée 1er Cru Cuvée Duvault-Blochet|burR|프랑스|부르고뉴 본 로마네|피노 누아|nuits|DRC 그랑 크뤼 밭의 포도로 일부 해에만 만드는 1등급 밭 이름의 와인입니다. 흔히 볼 수 없습니다.|오리 가슴살 구이;버섯 리소토|로마네콩티 뒤보블로쉐 디알씨|2,2,4,|1999년산이 특히 유명
+leroymus|르루아 뮈지니|Domaine Leroy Musigny Grand Cru|burR|프랑스|부르고뉴 샹볼 뮈지니|피노 누아|nuits|세계 평균 가격 1위에 오른 와인. 한 해 몇백 병뿐이며 비단 같은 질감과 깊은 향으로 전설이 되었습니다.|비둘기 구이;송아지 안심;트러플 요리|르로이 뮤지니 랄루 musigny|3,3,4,|1990·1999·2005·2006·2015년산이 특히 유명
+leroychamb|르루아 샹베르탱|Domaine Leroy Chambertin Grand Cru|burR|프랑스|부르고뉴 즈브레 샹베르탱|피노 누아|nuits|나폴레옹이 사랑했다는 샹베르탱 밭을 르루아가 바이오다이나믹으로 가꾼 와인. 구조가 단단합니다.|소고기 와인찜;비둘기 구이;에푸아스 치즈|르로이 샹베르땅 chambertin|3,3,4,|1990·1999·2005·2010·2015년산이 특히 유명
+leroybm|르루아 본 로마네 오 보 몽|Domaine Leroy Vosne-Romanée 1er Cru Aux Beaux Monts|burR|프랑스|부르고뉴 본 로마네|피노 누아|nuits|1등급 밭인데도 웬만한 그랑 크뤼보다 비싼 와인. 향신료와 장미 향이 진합니다.|오리 가슴살 구이;한우 안심|르로이 보몽 beaumonts|3,3,4,|1999·2005·2010·2012·2015년산이 특히 유명
+leroycomb|르루아 즈브레 샹베르탱 레 콩보트|Domaine Leroy Gevrey-Chambertin 1er Cru Les Combottes|burR|프랑스|부르고뉴 즈브레 샹베르탱|피노 누아|nuits|그랑 크뤼 밭들에 둘러싸인 1등급 밭. 르루아 특유의 농축된 과일 향이 납니다.|소고기 와인찜;양송이 버터볶음|르로이 꽁보뜨 combottes|3,3,4,|2005·2010·2013·2015년산이 특히 유명
+davcriots|도브네 크리오 바타르 몽라셰|Domaine d'Auvenay Criots-Bâtard-Montrachet Grand Cru|burW|프랑스|부르고뉴 샤사뉴 몽라셰|샤르도네|bwhite|르루아의 주인 랄루 비즈 르루아가 개인 도멘에서 만드는 화이트. 생산량이 극히 적습니다.|랍스터 버터구이;가리비 관자;브레스 닭 크림 요리|도브네이 르루아 크리오바타르 auvenay|5,0,5,|2005·2010·2011·2014년산이 특히 유명
+davchev|도브네 슈발리에 몽라셰|Domaine d'Auvenay Chevalier-Montrachet Grand Cru|burW|프랑스|부르고뉴 퓔리니 몽라셰|샤르도네|bwhite|몽라셰 바로 위 비탈의 그랑 크뤼. 돌 같은 광물 느낌과 힘이 함께 있는 초희귀 화이트입니다.|랍스터 버터구이;광어 버터구이;캐비아|도브네이 르루아 슈발리에몽라쉐 auvenay chevalier|4,0,5,|2010·2013·2014년산이 특히 유명
+davbat|도브네 바타르 몽라셰|Domaine d'Auvenay Bâtard-Montrachet Grand Cru|burW|프랑스|부르고뉴 퓔리니 몽라셰|샤르도네|bwhite|도브네 화이트 중 가장 풍만한 스타일. 세계 평균 가격 상위 10위 안에 드는 와인입니다.|랍스터 버터구이;송아지 크림 스튜|도브네이 르루아 바따르몽라쉐 auvenay batard|5,0,4,|2010·2014·2017년산이 특히 유명
+davmazis|도브네 마지 샹베르탱|Domaine d'Auvenay Mazis-Chambertin Grand Cru|burR|프랑스|부르고뉴 즈브레 샹베르탱|피노 누아|nuits|화이트로 유명한 도브네의 몇 안 되는 레드. 야생 과일과 흙 향이 깊습니다.|비둘기 구이;소고기 와인찜|도브네이 르루아 마지샹베르땅 auvenay mazis|3,3,4,|1999·2005·2010·2015년산이 특히 유명
+davbm|도브네 본 마르|Domaine d'Auvenay Bonnes-Mares Grand Cru|burR|프랑스|부르고뉴 샹볼 뮈지니|피노 누아|nuits|힘과 향기를 함께 가진 본 마르 밭의 희귀 레드. 경매에서나 만날 수 있습니다.|비둘기 구이;한우 안심|도브네이 르루아 본마르 auvenay bonnes mares|3,3,4,|1999·2005·2009·2010년산이 특히 유명
+davpul|도브네 퓔리니 몽라셰 레 앙세녜르|Domaine d'Auvenay Puligny-Montrachet Les Enseignères|burW|프랑스|부르고뉴 퓔리니 몽라셰|샤르도네|bwhite|마을 등급 밭인데도 수백만 원에 거래되는 화이트. 밭보다 만든 사람의 이름이 값을 정한 예입니다.|가리비 관자;광어 버터구이|도브네이 르루아 앙세니에르 auvenay|4,0,5,|2010·2014·2017년산이 특히 유명
+davmeu|도브네 뫼르소 레 나르보|Domaine d'Auvenay Meursault Les Narvaux|burW|프랑스|부르고뉴 뫼르소|샤르도네|bwhite|뫼르소 언덕 위쪽 밭의 화이트. 버터와 견과류 향에 날카로운 산도가 받쳐 줍니다.|랍스터 버터구이;숙성 콩테 치즈|도브네이 르루아 나르보 뫼르쏘 auvenay|4,0,5,|2008·2010·2014년산이 특히 유명
+davmac|도브네 오세 뒤레스 라 마카브레|Domaine d'Auvenay Auxey-Duresses La Macabrée|burW|프랑스|부르고뉴 오세 뒤레스|샤르도네|bwhite|소박한 마을 오세 뒤레스의 화이트를 명품 반열에 올린 와인입니다.|가리비 관자;로스트 치킨|도브네이 르루아 마까브레 auvenay|4,0,5,|2005·2009·2014년산이 특히 유명
+davali|도브네 부르고뉴 알리고테|Domaine d'Auvenay Bourgogne Aligoté|burW|프랑스|부르고뉴 오세 뒤레스|알리고테|bwhite|보통은 저렴한 품종 알리고테로 만든 세계에서 가장 비싼 알리고테입니다.|생굴;염소 치즈|도브네이 르루아 알리고떼 auvenay aligote|3,0,5,|2010·2014년산이 특히 유명
+roumus|조르주 루미에 뮈지니|Domaine Georges Roumier Musigny Grand Cru|burR|프랑스|부르고뉴 샹볼 뮈지니|피노 누아|nuits|한 해 한두 통만 나오는 루미에의 최고봉. 제비꽃 향과 투명한 질감으로 수집가들이 찾습니다.|비둘기 구이;오리 가슴살 구이;트러플 요리|룸미에 뮤지니 roumier musigny|3,3,4,|1990·1995·1999·2005·2010년산이 특히 유명
+rouamo|조르주 루미에 샹볼 뮈지니 레 자무뢰즈|Domaine Georges Roumier Chambolle-Musigny 1er Cru Les Amoureuses|burR|프랑스|부르고뉴 샹볼 뮈지니|피노 누아|nuits|'연인들'이라는 뜻의 밭. 1등급이지만 그랑 크뤼 대접을 받는 우아한 와인입니다.|오리 가슴살 구이;송아지 안심|룸미에 아무뢰즈 연인들 roumier amoureuses|2,2,4,|1990·1995·1999·2005·2010년산이 특히 유명
+roubm|조르주 루미에 본 마르|Domaine Georges Roumier Bonnes-Mares Grand Cru|burR|프랑스|부르고뉴 샹볼 뮈지니|피노 누아|nuits|루미에를 대표하는 그랑 크뤼. 샹볼의 향기에 근육질의 힘이 더해집니다.|비둘기 구이;한우 안심;에푸아스 치즈|룸미에 본마르 roumier bonnes mares|3,3,4,|1985·1990·1999·2005·2010년산이 특히 유명
+rouscham|아르망 루소 샹베르탱|Domaine Armand Rousseau Chambertin Grand Cru|burR|프랑스|부르고뉴 즈브레 샹베르탱|피노 누아|nuits|샹베르탱의 기준으로 통하는 와인. 붉은 과일과 감초 향, 단단한 뼈대가 특징입니다.|비둘기 구이;소고기 와인찜;에푸아스 치즈|아르멍 루쏘 샹베르땅 rousseau chambertin|3,3,4,|1990·1999·2005·2010·2015·2019년산이 특히 유명
+rouscsj|아르망 루소 클로 생 자크|Domaine Armand Rousseau Gevrey-Chambertin 1er Cru Clos Saint-Jacques|burR|프랑스|부르고뉴 즈브레 샹베르탱|피노 누아|nuits|법으로는 1등급이지만 가격과 평가는 그랑 크뤼급인 밭입니다. 루소가 새 오크통을 많이 써서 정성을 들입니다.|오리 가슴살 구이;소고기 와인찜|루쏘 끌로생자크 rousseau|3,3,4,|1985·1999·2005·2010·2015년산이 특히 유명
+jayercp|앙리 자이에 크로 파랑투|Henri Jayer Vosne-Romanée 1er Cru Cros Parantoux|burR|프랑스|부르고뉴 본 로마네|피노 누아|nuits|'부르고뉴의 신' 앙리 자이에가 버려진 밭을 되살려 만든 전설. 2006년 세상을 떠나 더는 나오지 않습니다.|비둘기 구이;트러플 요리;한우 안심|앙리쟈이에 크로빠랑뚜 jayer parantoux|3,3,4,|1978·1985·1990·1999년산이 특히 유명
+jayervr|앙리 자이에 본 로마네|Henri Jayer Vosne-Romanée|burR|프랑스|부르고뉴 본 로마네|피노 누아|nuits|마을 등급이지만 자이에의 이름만으로 수백만 원에 거래됩니다. 순수한 과일 향이 특징입니다.|오리 가슴살 구이;버섯 리소토|앙리쟈이에 jayer|2,2,4,|1985·1990·1993년산이 특히 유명
+jayernsg|앙리 자이에 뉘 생 조르주|Henri Jayer Nuits-Saint-Georges|burR|프랑스|부르고뉴 뉘 생 조르주|피노 누아|nuits|자이에의 와인 가운데서는 그나마 낮은 가격의 와인. 야성적인 검은 과일 향이 납니다.|양갈비 허브구이;버섯 리소토|앙리쟈이에 뉘생조르쥬 jayer|3,3,4,|1985·1990년산이 특히 유명
+meocp|메오 카뮈제 크로 파랑투|Domaine Méo-Camuzet Vosne-Romanée 1er Cru Cros Parantoux|burR|프랑스|부르고뉴 본 로마네|피노 누아|nuits|앙리 자이에에게 배운 도멘이 같은 밭에서 만드는 와인. 진하고 향신료 향이 강합니다.|비둘기 구이;한우 안심|메오까뮤제 크로빠랑뚜 meo parantoux|3,3,4,|1999·2005·2010·2015년산이 특히 유명
+lblarom|리제 벨레르 라 로마네|Domaine du Comte Liger-Belair La Romanée Grand Cru|burR|프랑스|부르고뉴 본 로마네|피노 누아|nuits|로마네 콩티 바로 위에 붙은 0.85헥타르의 밭. 프랑스에서 가장 작은 원산지 명칭입니다.|비둘기 구이;송아지 안심;트러플 요리|리져벨레어 라로마네 liger belair|3,3,4,|2005·2010·2015년산이 특히 유명
+ponsotcr|퐁소 클로 드 라 로슈 비에유 비뉴|Domaine Ponsot Clos de la Roche Grand Cru Vieilles Vignes|burR|프랑스|부르고뉴 모레 생 드니|피노 누아|nuits|오래된 포도나무에서 늦게 수확해 만드는 모레 생 드니의 상징. 1980년대 빈티지가 전설입니다.|소고기 와인찜;비둘기 구이|뽕소 끌로드라로슈 ponsot|3,3,4,|1980·1985·1990·1991년산이 특히 유명
+ponsotcsd|퐁소 클로 생 드니|Domaine Ponsot Clos Saint-Denis Grand Cru Très Vieilles Vignes|burR|프랑스|부르고뉴 모레 생 드니|피노 누아|nuits|아주 늙은 포도나무에서 나오는 희귀한 그랑 크뤼. 가짜가 많이 돌아 출처 확인이 중요합니다.|오리 가슴살 구이;송아지 안심|뽕소 끌로생드니 ponsot|2,2,4,|1985·1990·1991년산이 특히 유명
+truchotcr|트뤼쇼 클로 드 라 로슈|Domaine Jacky Truchot Clos de la Roche Grand Cru Vieilles Vignes|burR|프랑스|부르고뉴 모레 생 드니|피노 누아|nuits|2005년을 끝으로 은퇴한 자키 트뤼쇼의 와인. 옅은 색에 섬세한 향으로 값이 계속 올랐습니다.|오리 가슴살 구이;로스트 치킨|트루쇼 끌로드라로슈 truchot|2,2,4,|1999·2002·2005년산이 특히 유명
+truchotcc|트뤼쇼 샤름 샹베르탱|Domaine Jacky Truchot Charmes-Chambertin Grand Cru Vieilles Vignes|burR|프랑스|부르고뉴 즈브레 샹베르탱|피노 누아|nuits|부드럽고 향기로운 샤름 밭을 가장 전통적인 방식으로 담은 와인입니다.|오리 가슴살 구이;버섯 리소토|트루쇼 샤름샹베르땅 truchot|2,2,4,|1999·2002·2005년산이 특히 유명
+dujacech|뒤작 에세조|Domaine Dujac Échezeaux Grand Cru|burR|프랑스|부르고뉴 플라제 에세조|피노 누아|nuits|포도송이째 발효해 꽃과 향신료 향이 화사한 뒤작의 그랑 크뤼입니다.|오리 가슴살 구이;송아지 안심|듀작 뒤자크 에세죠 dujac|2,2,4,|1985·1990·1999·2005년산이 특히 유명
+cochecc|코슈 뒤리 코르통 샤를마뉴|Domaine Coche-Dury Corton-Charlemagne Grand Cru|burW|프랑스|부르고뉴 알록스 코르통|샤르도네|bwhite|부르고뉴 화이트의 최고 장인이 만드는 유일한 그랑 크뤼. 성냥불 향과 팽팽한 산도가 상징입니다.|랍스터 버터구이;광어 버터구이;숙성 콩테 치즈|꼬쉬뒤리 꼬르똥샤를마뉴 coche dury|4,0,5,|1996·2000·2010·2014년산이 특히 유명
+cocheper|코슈 뒤리 뫼르소 페리에르|Domaine Coche-Dury Meursault 1er Cru Les Perrières|burW|프랑스|부르고뉴 뫼르소|샤르도네|bwhite|뫼르소에서 가장 높이 치는 밭. 돌 느낌과 고소한 향이 정교하게 맞물립니다.|가리비 관자;랍스터 버터구이|꼬쉬뒤리 뫼르쏘 뻬리에르 coche dury|4,0,5,|1996·2007·2010·2014년산이 특히 유명
+lefmont|르플레브 몽라셰|Domaine Leflaive Montrachet Grand Cru|burW|프랑스|부르고뉴 몽라셰|샤르도네|bwhite|퓔리니의 명가 르플레브가 손바닥만 한 구획에서 한 해 몇백 병만 만드는 몽라셰입니다.|랍스터 버터구이;캐비아;브레스 닭 크림 요리|르플래브 몽라쉐 leflaive|5,0,5,|1996·2002·2010·2014년산이 특히 유명
+lefbat|르플레브 바타르 몽라셰|Domaine Leflaive Bâtard-Montrachet Grand Cru|burW|프랑스|부르고뉴 퓔리니 몽라셰|샤르도네|bwhite|풍만한 바타르 밭을 단정하게 다듬은 와인. 배와 헤이즐넛 향에 긴 여운이 있습니다.|랍스터 버터구이;가리비 관자|르플래브 바따르몽라쉐 leflaive batard|5,0,4,|1996·2000·2002·2010·2014년산이 특히 유명
+lafonmont|콩트 라퐁 몽라셰|Domaine des Comtes Lafon Montrachet Grand Cru|burW|프랑스|부르고뉴 몽라셰|샤르도네|bwhite|뫼르소의 명가 콩트 라퐁이 가진 몽라셰. 크림 같은 질감과 힘이 돋보입니다.|랍스터 버터구이;송아지 크림 스튜|꽁뜨라퐁 몽라쉐 comtes lafon|5,0,4,|2002·2005·2010·2014년산이 특히 유명
+perrotch|페로 미노 샹베르탱|Domaine Perrot-Minot Chambertin Grand Cru Vieilles Vignes|burR|프랑스|부르고뉴 즈브레 샹베르탱|피노 누아|nuits|국내에서 실제로 구할 수 있는 샹베르탱. 농익은 과일 향에 구조가 또렷합니다.|소고기 와인찜;비둘기 구이|페로미뇨 샹베르땅 perrot minot|3,3,4,|2005·2010·2015·2018년산이 특히 유명
+perrotfu|페로 미노 샹볼 뮈지니 레 퓌에|Domaine Perrot-Minot Chambolle-Musigny 1er Cru Les Fuées|burR|프랑스|부르고뉴 샹볼 뮈지니|피노 누아|nuits|본 마르 바로 옆 1등급 밭. 샹볼다운 꽃향기에 깊이가 더해진 와인입니다.|오리 가슴살 구이;송아지 안심|페로미뇨 퓌에 perrot minot|2,2,4,|2010·2015·2018·2019년산이 특히 유명
+dugatcc|뒤가 피 샤름 샹베르탱|Domaine Dugat-Py Charmes-Chambertin Grand Cru|burR|프랑스|부르고뉴 즈브레 샹베르탱|피노 누아|nuits|늙은 포도나무로 만드는 짙고 진한 스타일의 즈브레. 어린 빈티지는 충분히 열어 두셔야 합니다.|소고기 와인찜;한우 안심|뒤갓삐 샤름샹베르땅 dugat py|4,3,4,|2005·2010·2015·2020년산이 특히 유명
+vogue|콩트 조르주 드 보귀에 샹볼 뮈지니|Domaine Comte Georges de Vogüé Chambolle-Musigny|burR|프랑스|부르고뉴 샹볼 뮈지니|피노 누아|nuits|뮈지니 밭의 대부분을 가진 명가. 이 집의 스타일을 만날 수 있는 입구 같은 와인입니다.|오리 가슴살 구이;버섯 리소토|꽁뜨드보귀에 보귀에 vogue|3,3,4,|2005·2010·2015·2020년산이 특히 유명
+grofamo|로베르 그로피에 샹볼 뮈지니 레 자무뢰즈|Domaine Robert Groffier Chambolle-Musigny 1er Cru Les Amoureuses|burR|프랑스|부르고뉴 샹볼 뮈지니|피노 누아|nuits|레 자무뢰즈 밭을 가장 넓게 가진 도멘. 향긋하고 부드러운 과일 맛이 매력입니다.|오리 가슴살 구이;송아지 안심|그로삐에 아무뢰즈 연인들 groffier|2,2,4,|2005·2010·2015·2019·2022년산이 특히 유명
+grofbm|로베르 그로피에 본 마르|Domaine Robert Groffier Bonnes-Mares Grand Cru|burR|프랑스|부르고뉴 샹볼 뮈지니|피노 누아|nuits|검은 과일과 향신료 향이 진한 그랑 크뤼. 국내에서는 해외직구 상품으로 보입니다.|비둘기 구이;한우 안심|그로삐에 본마르 groffier|3,3,4,|2005·2010·2015·2019년산이 특히 유명
+boilchev|앙리 부아요 슈발리에 몽라셰|Henri Boillot Chevalier-Montrachet Grand Cru|burW|프랑스|부르고뉴 퓔리니 몽라셰|샤르도네|bwhite|깨끗하고 팽팽한 화이트로 이름난 앙리 부아요의 그랑 크뤼. 레몬과 흰 돌 느낌이 납니다.|광어 버터구이;랍스터 버터구이;캐비아|앙리브아요 슈발리에몽라쉐 boillot|4,0,5,|2010·2014·2017·2018년산이 특히 유명
+lepin|르 팽|Le Pin|bdxR|프랑스|보르도 포므롤|메를로|right|2.7헥타르 남짓한 작은 밭의 메를로. 차고에서 시작해 페트뤼스와 나란히 서게 된 와인입니다.|트러플 리소토;한우 안심;오리 콩피|르뺑 르팽 lepin|4,3,3,|1982·1990·2000·2009·2010년산이 특히 유명
+evangile|샤토 레방질|Château L'Évangile|bdxR|프랑스|보르도 포므롤|메를로, 카베르네 프랑|right|라피트 로칠드 가문이 가진 포므롤. 산딸기와 초콜릿 향이 부드럽고 화려합니다.|오리 콩피;트러플 리소토|레방쥘 에방질 evangile|4,3,3,|1982·1990·2000·2009·2010년산이 특히 유명
+hbblanc|샤토 오 브리옹 블랑|Château Haut-Brion Blanc|bdxw|프랑스|보르도 페삭 레오냥|세미용, 소비뇽 블랑|-|1등급 샤또 오 브리옹의 화이트. 보르도 드라이 화이트 중 가장 비싸고 레드처럼 오래 묵힐 수 있습니다.|랍스터 구이;광어 버터구이;가리비 관자|오브리옹 블랑 화이트 haut brion|5,0,4,|1989·1994·2009·2012·2017년산이 특히 유명
+angelusho|앙젤뤼스 오마주 아 엘리자베트 부셰|Château Angélus Hommage à Elisabeth Bouchet|bdxR|프랑스|보르도 생테밀리옹|카베르네 프랑|right|앙젤뤼스의 늙은 카베르네 프랑만으로 만든 한정 와인입니다. 이름은 가문의 어른에게 바친 것입니다.|한우 안심;양갈비 허브구이|안젤루스 엘리자베스부셰 angelus|4,4,3,
+sauteloup|페트뤼스 소트 루 레제르브 드 라 파미유|Petrus Saute-Loup Réserve de la Famille|bdxR|프랑스|보르도 포므롤|메를로|right|페트뤼스 이름으로 나오는 보기 드문 별도 와인입니다. 포므롤 메를로의 짙은 과일 향이 중심입니다.|트러플 리소토;한우 안심|뻬트뤼스 쏘뜨루 페트루스 petrus|4,3,3,
+lplalique|라포리 페라게 라리크 카라페|Château Lafaurie-Peyraguey Lalique Carafe|saut|프랑스|보르도 소테른|세미용, 소비뇽 블랑|sautern|크리스털 명가 라리크의 병에 담은 1등급 소테른. 병값이 상당 부분을 차지하는 수집용입니다.|로크포르 치즈;푸아그라;살구 타르트|라포리페라귀 랄리크 lalique|5,0,4,5
+chaveherm|장 루이 샤브 에르미타주|Domaine Jean-Louis Chave Hermitage|syr|프랑스|론 에르미타주|시라|nrhone|1481년부터 이어 온 에르미타주의 최고 명가. 여러 밭을 섞어 균형과 깊이를 만듭니다.|양갈비 허브구이;후추 스테이크;사슴고기 구이|장루이샤브 에르미따쥬 에르미타쥐 chave|4,4,4,|1978·1990·1991·2003·2010·2015년산이 특히 유명
+cathelin|샤브 에르미타주 퀴베 카틀랭|Domaine Jean-Louis Chave Ermitage Cuvée Cathelin|syr|프랑스|론 에르미타주|시라|nrhone|1990년부터 아주 좋은 해에만 만든 샤브의 특별판. 론에서 가장 비싼 와인입니다.|양갈비 허브구이;사슴고기 구이|장루이샤브 에르미따쥬 까뜰랭 cathelin|5,4,4,|1990·1991·1995·2003·2009년산이 특히 유명
+lachapelle|폴 자불레 에르미타주 라 샤펠|Paul Jaboulet Aîné Hermitage La Chapelle|syr|프랑스|론 에르미타주|시라|nrhone|언덕 위 작은 예배당에서 이름을 딴 와인. 1961년산은 20세기 최고의 와인으로 자주 꼽힙니다.|양갈비 허브구이;후추 스테이크|쟈불레 라샤펠 jaboulet la chapelle|4,4,4,|1961·1978·1990년산이 특히 유명
+jametcb|자메 코트 로티 코트 브륀|Domaine Jamet Côte-Rôtie Côte Brune|syr|프랑스|론 코트 로티|시라|nrhone|코트 로티의 전통파 명가가 한 해 두세 통만 만드는 단일 밭 와인. 올리브와 후추 향이 깊습니다.|양갈비 허브구이;오리 구이|쟈메 꼬뜨로띠 꼬뜨브륀 jamet|4,4,4,|1988·1990·1999·2010·2015년산이 특히 유명
+turque|이 기갈 코트 로티 라 튀르크|E. Guigal Côte-Rôtie La Turque|syr|프랑스|론 코트 로티|시라, 비오니에|nrhone|라 물린, 라 랑돈과 함께 '라라라'로 불리는 기갈의 3대 단일 밭. 향기와 힘의 중간쯤입니다.|양갈비 허브구이;후추 스테이크|기갈 라뛰르크 라라라 guigal|5,4,3,|1985·1988·1990·1991·1999·2009년산이 특히 유명
+gentaz|장타즈 데르비유 코트 로티|Marius Gentaz-Dervieux Côte-Rôtie Côte Brune|syr|프랑스|론 코트 로티|시라|nrhone|1993년에 은퇴한 마리위스 장타즈의 와인. 남은 병이 거의 없어 경매에서만 보입니다.|양갈비 허브구이;오리 구이|장따즈 꼬뜨로띠 gentaz|4,4,4,|1978·1985·1988·1989·1990년산이 특히 유명
+versetc|노엘 베르세 코르나스|Noël Verset Cornas|syr|프랑스|론 코르나스|시라|nrhone|코르나스의 전설적인 장인. 2006년 무렵 은퇴했고 야생적인 향과 부드러움을 함께 지녔습니다.|멧돼지 스튜;양갈비 허브구이|노엘베르쎄 꼬르나스 verset|4,4,4,|1985·1988·1990·1999년산이 특히 유명
+gonon|피에르 고농 생 조제프 비에유 비뉴|Pierre Gonon Saint-Joseph Vieilles Vignes|syr|프랑스|론 생 조제프|시라|nrhone|보통 몇만 원대인 생 조제프에서 100만원을 넘긴 드문 예. 늙은 포도나무로 가끔만 만듭니다.|양갈비 허브구이;오리 구이|삐에르고농 생조셉 gonon|4,3,4,|2006·2009·2010·2015년산이 특히 유명
+trollat|레몽 트롤라 생 조제프|Raymond Trollat Saint-Joseph|syr|프랑스|론 생 조제프|시라|nrhone|내추럴 와인 애호가들이 우러러보는 옛 생산자의 와인. 은퇴 뒤 값이 크게 올랐습니다.|양갈비 허브구이;샤퀴테리|트롤라 생조셉 trollat|3,3,4,|1979·1985·1990·2005년산이 특히 유명
+oversav|메종 피에르 오베르누아 아르부아 푸피앙 사바냥|Maison Pierre Overnoy (Houillon) Arbois Pupillin Savagnin|jura|프랑스|쥐라 아르부아 푸피앙|사바냥|-|쥐라 토착 품종 사바냥을 여러 해 묵힌 와인. 호두와 카레 향, 강한 산도가 독특합니다.|숙성 콩테 치즈;호두;카레 크림 치킨|오베르누아 사바냉 내추럴 overnoy|4,0,5,
+overvj|메종 피에르 오베르누아 뱅 존|Maison Pierre Overnoy Arbois Pupillin Vin Jaune|jura|프랑스|쥐라 아르부아 푸피앙|사바냥|-|6년 넘게 통에서 숙성하는 '노란 와인'. 호두와 향신료 향이 몇십 년 이어집니다. 620ml 병에 담깁니다.|숙성 콩테 치즈;모렐 버섯 크림 치킨|오베르누아 방존 뱅존 vin jaune|4,0,5,
+kagami|도멘 데 미루아 아이 니드 더 선|Domaine des Miroirs (Kenjiro Kagami) I Need the Sun|jura|프랑스|쥐라|화이트 품종 (확인 안 됨)|-|일본인 겐지로 가가미가 쥐라에서 만드는 내추럴 와인. 생산량이 적어 순식간에 사라집니다.|숙성 콩테 치즈;가리비 관자|카가미 미로와 미루아르 내추럴 kagami miroirs|3,0,5,
+krugmesnil|크룩 클로 뒤 메닐|Krug Clos du Mesnil Blanc de Blancs|champ|프랑스|샹파뉴 르 메닐 쉬르 오제|샤르도네|champ|담으로 둘러싸인 1.84헥타르의 밭 하나로 만드는 샴페인. 날카로운 산도와 깊은 견과류 향이 납니다.|캐비아;랍스터 버터구이;가리비 관자|크뤼그 끌로뒤메닐 krug|4,0,5,|1979·1985·1988·1996·2002·2008년산이 특히 유명
+krugamb|크룩 클로 당보네|Krug Clos d'Ambonnay Blanc de Noirs|champ|프랑스|샹파뉴 앙보네|피노 누아|champ|0.68헥타르의 피노 누아 밭 하나로만 만드는 크룩의 최고가 와인. 1995년산이 첫 빈티지입니다.|캐비아;트러플 요리;오리 가슴살 구이|크뤼그 끌로당보네 krug|5,0,5,|1995·1996·1998·2002년산이 특히 유명
+krugpc|크룩 프라이빗 퀴베|Krug Private Cuvée|champ|프랑스|샹파뉴 랭스|피노 누아, 샤르도네, 피노 뫼니에|champ|그랑 퀴베가 나오기 전인 1970년대 말까지 팔던 크룩의 대표 샴페인. 지금은 오래된 병만 남아 있습니다.|트러플 감자튀김;숙성 콩테 치즈|크뤼그 프라이빗뀌베 krug|4,0,4,
+selmil|자크 셀로스 밀레짐|Jacques Selosse Millésime Blanc de Blancs Grand Cru|champ|프랑스|샹파뉴 아비즈|샤르도네|champ|소규모 생산자 샴페인의 시대를 연 셀로스의 빈티지 와인. 셰리 같은 깊은 향이 특징입니다.|숙성 콩테 치즈;랍스터 버터구이|쟈크셀로스 셀로쓰 selosse|5,0,5,|1996·1998·2002·2008년산이 특히 유명
+selsub|자크 셀로스 쉽스탕스|Jacques Selosse Substance Blanc de Blancs Grand Cru|champ|프랑스|샹파뉴 아비즈|샤르도네|champ|1986년부터 해마다 새 와인을 보태 섞는 방식으로 만듭니다. 호두와 말린 과일 향이 진합니다.|숙성 콩테 치즈;트러플 요리;푸아그라|쟈크셀로스 섭스탠스 서브스탕스 selosse substance|5,0,5,
+selrose|자크 셀로스 로제|Jacques Selosse Rosé Grand Cru Brut|champ|프랑스|샹파뉴 아비즈|샤르도네, 피노 누아|champ|샤르도네에 앙보네의 피노 누아를 조금 섞은 로제. 붉은 열매와 견과류 향이 겹칩니다.|훈제 오리;참치 타다키|쟈크셀로스 로제샴페인 selosse rose|4,1,5,
+selexq|자크 셀로스 엑스키즈|Jacques Selosse Exquise Sec|champ|프랑스|샹파뉴 아비즈|샤르도네|champ|셀로스 가운데 단맛을 살짝 남긴 '섹' 스타일 샴페인. 디저트와 함께 마시기 좋습니다.|살구 타르트;브리야 사바랭 치즈|쟈크셀로스 엑스퀴즈 selosse exquise|4,0,4,3
+dpp3|돔 페리뇽 P3|Dom Pérignon P3 Plénitude 3|champ|프랑스|샹파뉴 에페르네|피노 누아, 샤르도네|champ|25년 이상 숙성한 뒤 내놓는 돔 페리뇽의 세 번째 절정. 2026년 세계에서 가장 비싼 샴페인으로 꼽혔습니다.|캐비아;트러플 요리;숙성 콩테 치즈|동페리뇽 플레니튀드 피쓰리 dom perignon|5,0,5,|1970·1982·1983·1990년산이 특히 유명
+dpoeno|돔 페리뇽 외노테크|Dom Pérignon Œnothèque|champ|프랑스|샹파뉴 에페르네|피노 누아, 샤르도네|champ|P2, P3라는 이름이 생기기 전에 쓰던 장기 숙성판의 이름입니다. 지금은 나오지 않습니다.|캐비아;랍스터 버터구이|동페리뇽 에노테크 외노떼끄 oenotheque|5,0,5,|1976·1985·1990·1996년산이 특히 유명
+dpoenor|돔 페리뇽 외노테크 로제|Dom Pérignon Œnothèque Rosé|champ|프랑스|샹파뉴 에페르네|피노 누아, 샤르도네|champ|오래 숙성해 내놓은 로제판. 말린 장미와 향신료 향이 나는 초희귀 샴페인입니다.|참치 타다키;훈제 오리;트러플 요리|동페리뇽 에노테크 로제 oenotheque rose|5,1,5,
+crisvin|루이 로드레 크리스탈 비노테크 로제|Louis Roederer Cristal Vinothèque Rosé|champ|프랑스|샹파뉴 랭스|피노 누아, 샤르도네|champ|크리스탈 로제를 20년가량 묵혀 다시 내놓는 한정판. 짠맛 도는 광물 느낌이 살아 있습니다.|참치 타다키;랍스터 구이|루이로더러 크리스탈 비노떼끄 cristal vinotheque|4,1,5,|1995·1996·1999·2002년산이 특히 유명
+girargonne|앙리 지로 아르곤 로제|Henri Giraud Argonne Aÿ Grand Cru Rosé|champ|프랑스|샹파뉴 아이|피노 누아, 샤르도네|champ|아르곤 숲의 참나무통에서 발효하는 힘 있는 샴페인의 로제판입니다.|오리 가슴살 구이;훈제 오리|앙리지로 아르공 giraud|5,1,4,
+collinenf|율리스 콜랭 레 장페르|Ulysse Collin Les Enfers Blanc de Blancs|champ|프랑스|샹파뉴 코트 드 세잔|샤르도네|champ|셀로스에게 배운 올리비에 콜랭의 단일 밭 샴페인. 몇 년 새 값이 몇 배로 올랐습니다.|랍스터 버터구이;숙성 콩테 치즈|율리스꼴랭 울리스콜린 ulysse collin|5,0,5,
+soldera|솔데라 카제 바세|Gianfranco Soldera Case Basse Sangiovese|bru|이탈리아|토스카나 몬탈치노|산지오베제|brunello|몬탈치노의 완벽주의자 솔데라의 산지오베제. 2012년 저장고 습격 사건으로 6개 해의 와인을 잃은 뒤 더 귀해졌습니다.|티본 스테이크;페코리노 치즈;멧돼지 라구 파스타|쏠데라 까제바쎄 솔데라 soldera|3,4,5,|1990·1999·2001·2004·2006년산이 특히 유명
+crichet|로아냐 바르바레스코 크리케트 파예|Roagna Barbaresco Crichet Pajè|neb|이탈리아|피에몬테 바르바레스코|네비올로|barolo|파예 밭 꼭대기의 늙은 포도로 10년 가까이 묵혀 내놓는 와인. 2025년 이탈리아 최고가 1위였습니다.|트러플 타야린 파스타;소고기 와인찜|로아냐 크리켓파예 roagna|4,5,5,|1996·2001·2004·2006·2010년산이 특히 유명
+cappellano|카펠라노 바롤로 오틴 피오린 피에 프랑코|Cappellano Barolo Otin Fiorin Piè Franco Michet|neb|이탈리아|피에몬테 세라룽가 달바|네비올로|barolo|접붙이지 않은 네비올로 나무로 만드는 바롤로. 평론가 점수를 거부한 집으로도 유명합니다.|트러플 타야린 파스타;소고기 와인찜;파르미지아노 레지아노|까펠라노 삐에프랑코 cappellano|4,5,5,|1998·2001·2004·2010·2013년산이 특히 유명
+rinaldibr|주세페 리날디 바롤로 브루나테 리제르바|Giuseppe Rinaldi Barolo Brunate Riserva|neb|이탈리아|피에몬테 라 모라|네비올로|barolo|전통파 바롤로를 상징하는 '치트리코' 리날디의 와인. 장미와 감초 향이 길게 갑니다.|소고기 와인찜;트러플 타야린 파스타|쥬세페리날디 브루나떼 rinaldi|4,5,5,|1978·1982·1989·1990년산이 특히 유명
+harlan|할란 이스테이트|Harlan Estate|cab|미국|나파 밸리 오크빌|카베르네 소비뇽 중심|napa|나파의 '1등급 샤또'를 목표로 세운 와이너리. 스크리밍 이글과 함께 컬트 와인의 대명사입니다.|립아이 스테이크;양갈비 허브구이;한우 채끝|하란에스테이트 할랜 harlan|5,5,3,|1994·1997·2001·2007·2013·2016년산이 특히 유명
+maiden|할란 더 메이든|Harlan Estate The Maiden|cab|미국|나파 밸리 오크빌|카베르네 소비뇽 중심|napa|할란 이스테이트의 세컨드 와인. 본 와인보다 일찍 마시기 좋습니다.|립아이 스테이크;한우 채끝|할란 세컨드 메이든 harlan maiden|5,4,3,|2007·2013·2016·2018년산이 특히 유명
+sesb|스크리밍 이글 소비뇽 블랑|Screaming Eagle Sauvignon Blanc|sb|미국|나파 밸리 오크빌|소비뇽 블랑|-|세계에서 가장 비싼 소비뇽 블랑. 기존 회원에게만 아주 적은 양을 팝니다.|생굴;랍스터 구이;염소 치즈|스크리밍이글 화이트 쇼블 screaming eagle|4,0,4,|2012·2013·2016년산이 특히 유명
+ghostprem|고스트 호스 프리모니션|Ghost Horse Vineyard Premonition Cabernet Sauvignon|cab|미국|나파 밸리|카베르네 소비뇽|napa|2025년 나파 평균 가격 1위. 처음부터 아주 높은 값을 매겨 소수에게만 직접 파는 와인입니다.|립아이 스테이크;블루 치즈|고스트홀스 프레모니션 ghost horse|5,5,3,
+ghostspec|고스트 호스 스펙터|Ghost Horse Vineyard Spectre Cabernet Sauvignon|cab|미국|나파 밸리|카베르네 소비뇽|napa|고스트 호스의 상위 카베르네 중 하나. 평론가 점수보다 희소성과 가격으로 이름난 와인입니다.|립아이 스테이크;한우 채끝|고스트홀스 스펙트르 ghost horse|5,5,3,
+realmabs|렐름 디 업서드|Realm Cellars The Absurd|cab|미국|나파 밸리|카베르네 소비뇽 중심 블렌드|napa|그해 가장 좋은 통만 골라 섞는 렐름의 최상위 와인. 이름은 '터무니없음'이라는 뜻입니다.|립아이 스테이크;양갈비 허브구이|렘 앱서드 realm absurd|5,5,3,|2013·2016·2018·2019년산이 특히 유명
+scarecrow|스케어크로우 카베르네 소비뇽|Scarecrow Cabernet Sauvignon|cab|미국|나파 밸리 러더퍼드|카베르네 소비뇽|napa|영화 '오즈의 마법사' 제작자의 옛 땅에서 1945년에 심은 나무로 시작한 와인입니다.|립아이 스테이크;한우 채끝;숙성 체다 치즈|스캐어크로우 허수아비 scarecrow|5,5,3,|2007·2012·2013·2016·2018년산이 특히 유명
+promontory|프로몬토리|Promontory|cab|미국|나파 밸리|카베르네 소비뇽 중심|napa|할란 가문의 다음 세대가 산속 밭에서 만드는 와인. 야생적이고 광물 느낌이 납니다.|양갈비 허브구이;립아이 스테이크|프로몬터리 promontory|5,5,4,|2012·2013·2016·2018년산이 특히 유명
+schraderos|슈레이더 올드 스파키|Schrader Cellars Old Sparky Beckstoffer To Kalon Cabernet Sauvignon|cab|미국|나파 밸리 오크빌|카베르네 소비뇽|napa|나파 최고의 밭으로 꼽히는 투 칼론의 가장 좋은 통으로 만드는 특별판입니다.|립아이 스테이크;바비큐 폭립|쉬레이더 투칼론 schrader|5,5,3,|2007·2012·2013·2016·2018년산이 특히 유명
+macdonald|맥도널드 카베르네 소비뇽|MacDonald Vineyards Cabernet Sauvignon|cab|미국|나파 밸리 오크빌|카베르네 소비뇽|napa|투 칼론 안의 오래된 가족 밭에서 형제가 만드는 와인. 화려함보다 절제된 스타일입니다.|립아이 스테이크;한우 채끝|맥도날드 투칼론 macdonald|4,4,3,|2013·2014·2016·2018년산이 특히 유명
+kongsjudge|콩스가드 더 저지 샤르도네|Kongsgaard The Judge Chardonnay|burW|미국|나파 밸리|샤르도네|-|바위투성이 언덕에서 아주 적게 거두는 샤르도네. 미국에서 가장 비싼 샤르도네로 꼽힙니다.|랍스터 버터구이;로스트 치킨|콩스가르드 져지 kongsgaard|5,0,4,|2012·2013·2016·2018년산이 특히 유명
+sqnstock|시네 쿠아 논 스톡홀름 신드롬|Sine Qua Non Stockholm Syndrome Syrah|shz|미국|캘리포니아 센트럴 코스트|시라 중심|-|2010년산으로 나온 한정 와인. 시네 쿠아 논 중에서도 특히 비싸게 거래됩니다.|바비큐 폭립;후추 스테이크|씨네콰논 스톡홀름신드롬 sqn|5,4,3,|2010년산이 특히 유명
+egontba|에곤 뮐러 샤르츠호프베르거 TBA|Egon Müller Scharzhofberger Riesling Trockenbeerenauslese|tba|독일|모젤 자르|리슬링|riesling|귀부균이 붙어 건포도처럼 마른 포도알만 골라 만듭니다. 만들지 못하는 해가 더 많은 세계 최고가 스위트 와인입니다.|로크포르 치즈;살구 타르트;단독으로 한 모금|에곤뮬러 트로켄베렌아우스레제 egon muller|4,0,5,5|1971·1975·1976·1989·1990·1999·2003년산이 특히 유명
+egonba|에곤 뮐러 샤르츠호프베르거 BA|Egon Müller Scharzhofberger Riesling Beerenauslese|tba|독일|모젤 자르|리슬링|riesling|TBA 바로 아래 단계의 스위트 리슬링. 꿀과 살구 향에 칼날 같은 산도가 있습니다.|로크포르 치즈;살구 타르트|에곤뮬러 베렌아우스레제 egon muller|4,0,5,5|1976·1989·1990·2003년산이 특히 유명
+egoneis|에곤 뮐러 샤르츠호프베르거 아이스바인|Egon Müller Scharzhofberger Riesling Eiswein|ice|독일|모젤 자르|리슬링|riesling|얼어붙은 포도를 새벽에 따서 짠 와인. 순수한 과일 단맛과 강한 산도가 특징입니다.|복숭아 타르트;블루 치즈|에곤뮬러 아이스와인 egon muller eiswein|4,0,5,5
+prumtba|요 요스 프륌 벨레너 존넨우어 TBA|Joh. Jos. Prüm Wehlener Sonnenuhr Riesling Trockenbeerenauslese|tba|독일|모젤 벨렌|리슬링|riesling|'해시계' 밭으로 유명한 모젤 명가의 최고 단계 스위트. 몇십 년이 지나도 신선합니다.|로크포르 치즈;복숭아 타르트|제이제이프륌 프룸 벨레너존네누어 prum|4,0,5,5|1971·1976·1990·2001년산이 특히 유명
+prumgtba|요 요스 프륌 그라허 히멜라이히 TBA|Joh. Jos. Prüm Graacher Himmelreich Riesling Trockenbeerenauslese|tba|독일|모젤 그라흐|리슬링|riesling|'하늘나라'라는 이름의 밭에서 나오는 초희귀 스위트 와인입니다.|살구 타르트;블루 치즈|제이제이프륌 프룸 히멜라이히 prum|4,0,5,5
+molitortba|마르쿠스 몰리토르 첼팅거 존넨우어 TBA|Markus Molitor Zeltinger Sonnenuhr Riesling Trockenbeerenauslese|tba|독일|모젤 첼팅겐|리슬링|riesling|현대 모젤을 이끄는 생산자의 최상위 스위트. 여러 빈티지가 평론가 만점을 받았습니다.|로크포르 치즈;크렘 브륄레|마커스몰리터 molitor|4,0,5,5
+kebtba|클로스터 에버바흐 슈타인베르거 TBA|Kloster Eberbach Steinberger Riesling Trockenbeerenauslese|tba|독일|라인가우|리슬링|riesling|12세기 수도원에서 시작한 와이너리. 영화 '장미의 이름' 촬영지로도 알려져 있습니다.|로크포르 치즈;살구 타르트|에버바하 수도원 스타인베르거 eberbach|4,0,5,5
+gmax|켈러 G-맥스 리슬링|Weingut Keller G-Max Riesling trocken|ries|독일|라인헤센|리슬링|riesling|달지 않은 독일 리슬링 중 가장 비싼 와인. 밭 이름을 밝히지 않는 것으로도 유명합니다.|광어회;랍스터 구이;가리비 관자|켈러 지맥스 gmax keller|3,0,5,1|2001·2004·2008·2010·2019년산이 특히 유명
+donntba|된호프 헤르만스휠레 TBA|Dönnhoff Niederhäuser Hermannshöhle Riesling Trockenbeerenauslese|tba|독일|나에|리슬링|riesling|나에 지역 최고의 밭으로 꼽히는 헤르만스휠레의 초희귀 스위트입니다.|복숭아 타르트;로크포르 치즈|돈호프 헤르만스훌레 donnhoff|4,0,5,5
+ermita|알바로 팔라시오스 레르미타|Álvaro Palacios L'Ermita|srhone|스페인|프리오라트 그라타욥스|가르나차 중심|-|가파른 점판암 비탈의 늙은 가르나차. 버려지던 산지 프리오라트를 세계에 알린 와인입니다.|양갈비 허브구이;새끼양 구이;만체고 치즈|에르미타 팔라시오스 ermita palacios|4,4,4,|1995·2000·2004·2013·2016·2020년산이 특히 유명
+tesolm|테소 라 몬하|Teso La Monja|ribera|스페인|토로|틴타 데 토로(템프라니요)|-|스페인 명문 에구렌 가문이 토로의 100년 넘은 나무로 만드는 최상위 와인입니다.|새끼양 구이;한우 채끝;만체고 치즈|떼소라몬하 teso monja|5,5,3,|2008·2010·2016년산이 특히 유명
+barcavelha|카사 페헤이리냐 바르카 벨랴|Casa Ferreirinha Barca Velha|spred|포르투갈|도우루|토리가 나시오날, 틴타 호리스 등|ptred|포르투갈의 국보급 레드. 1952년 이후 스무 번 남짓만 나왔고 이 이름을 붙일 만한 해에만 만듭니다.|새끼양 구이;소고기 와인찜;숙성 양젖 치즈|바르까벨랴 바르카벨하 barca velha|4,4,4,|1965·1978·1983·1991·2004·2008·2011년산이 특히 유명
+bin180|펜폴즈 빈 180|Penfolds Bin 180 Cabernet Shiraz|auscab|호주|쿠나와라|카베르네 소비뇽, 쉬라즈|-|펜폴즈가 특별한 해에 따로 내는 한정 와인. 2026년 가격표에서 그랜지보다 비쌉니다.|립아이 스테이크;양갈비 허브구이|펜폴드 빈180 penfolds|5,5,3,
+krugvint|크룩 빈티지|Krug Vintage Brut|champ|프랑스|샹파뉴 랭스|피노 누아, 샤르도네, 피노 뫼니에|champ|한 해의 개성을 그대로 담는 크룩의 빈티지 샴페인. 10년 이상 묵혀 내놓습니다.|캐비아;트러플 감자튀김;숙성 콩테 치즈|크뤼그 빈티지 krug vintage|4,0,5,|1988·1990·1996·2002·2008년산이 특히 유명
+viettivil|비에티 바롤로 리제르바 빌레로|Vietti Barolo Riserva Villero|neb|이탈리아|피에몬테 카스틸리오네 팔레토|네비올로|barolo|1982년부터 좋은 해에만 내놓는 비에티의 최상위 바롤로. 해마다 화가의 그림을 라벨에 담습니다.|트러플 타야린 파스타;소고기 와인찜;파르미지아노 레지아노|비에띠 발레로 비예로 vietti villero|4,5,5,|1982·2001·2004·2007·2010·2013·2016년산이 특히 유명
