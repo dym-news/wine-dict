@@ -1,0 +1,73 @@
+farch wc:24/62.99
+farcab wc:23/99.99
+caymus wc:24/79.99
+silveroak wc:21/159.99
+artemis wc:23/69.99 sf:21/105
+opus wc:23/489.99
+caymusss wc:20/179.99
+hillside wc:21/299.99,18/375.99
+montelena wc:21/217.99
+mayacamas wc:20/159.99
+heitz wc:19/292.99
+gajabb ml:21/399,22/399
+dagromis ml:21/139.99
+prunotto ml:22/64.99
+ravera ml:21/249
+tignanello wc:23/189.99 sf:22/185
+ornellaia wc:23/269.99
+sassicaia wc:23/319.99
+masseto wc:23/999.99
+lucente wc:23/25.97
+levolte wc:24/29.99
+flaccianello wc:22/203.99
+dogpoint wc:25/21.99 sf:25.99
+cloudy wc:26/34.99
+kimc wc:26/15.97
+whisper sf:25/21.99
+desert8 mj:23/49.5
+valbuena sf:20/190
+pontet ml:21/128.99 sf:17/100
+angelus sf:19/390
+armailhac sf:11/74.99
+closfourtet ml10:20/134.99
+gaffeliere ml10:21/86
+pavie ml10:21/360,20/370,15/495
+figeac ml10:21/255
+cheval ml10:16/1300,21/544
+ausone ml10:20/890
+glacoste ml:20/89
+lafite ml:21/674,20/790,95/1799
+latour ml:10/2290,09/1645
+mouton ml:21/650
+margaux ml:21/620,08/990,07/920
+palmer ml:21/354
+pichonbaron ml:23/176.67
+lbarton ml10:21/88.99,14/134.99
+ducru ml10:21/250,22/299,23/165
+talbot ml10:19/66,15/109.99
+lagrange ml10:22/69,21/60
+gruaud ml10:22/109,05/220
+poyferre ml10:14/119
+rayas ml:10/2995,09/2995
+donmelchor wc10:22/167.99
+montes wc10:22/25.97
+muga wc:22/31.99
+murrieta wc:22/33.99
+laurentp wc:64.99
+moet wc:57.99
+veuve wc:74.99
+polroger wc:79.99
+bollinger wc:79.99
+domp wc:18/309.97
+cristal wc:18/389.99
+montrose ml:21/184.99,19/204
+cos ml:19/240,10/349
+pagodes ml:20/54.99,22/69,17/59
+closduval wc:23/55
+bramare wc:23/60
+catena wc:24/24
+piandelle ml:21/79.99
+biondir ml:19/999,10/1499
+velhotes kpk:7 whp:6.56
+dalat ld:135000 rtd:120000 srd:135000
+blocksroad klk:18/40 nck:18/34.99 bhw:18/22.99 vch:18/17.99

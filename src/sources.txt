@@ -1,0 +1,50 @@
+aw|국내|한국|에이와인 (awine.kr)|2026-12|KRW|1000|매장가|https://awine.kr/wine-list/
+aw10|국내|한국|에이와인 (awine.kr)|2026-10|KRW|1000|매장가|https://awine.kr/wine-list/
+aw09|국내|한국|에이와인 (awine.kr)|2026-09|KRW|1000|매장가|https://awine.kr/wine-list/?theme_list=n-down&country=argentina
+ds|국내|한국|데일리샷 최저가|2026-12|KRW|1000|매장가|https://dailyshot.co/
+ds11|국내|한국|데일리샷 최저가|2026-11|KRW|1000|매장가|https://dailyshot.co/
+dsp|국내|한국|데일리샷 표시가|2026-12|KRW|1000|평소가|https://dailyshot.co/
+cu|국내|한국|데일리샷 CU 픽업|2026-12|KRW|1000|매장가|https://dailyshot.co/m/item/4390
+kh|국내|한국|키햐|2026-12|KRW|1000|매장가|https://m.kihya.com/
+kh10|국내|한국|키햐|2026-10|KRW|1000|매장가|https://m.kihya.com/
+ed|국내|한국|이마트에브리데이|2026-12|KRW|1000|행사가|https://dailyshot.co/m/item/4390
+edp|국내|한국|이마트에브리데이|2026-12|KRW|1000|평소가|https://dailyshot.co/m/item/4390
+gq|국내|한국|코스트코·트레이더스 (GQ 기사)|2026-11|KRW|1000|평소가|https://www.gqkorea.co.kr/?p=411546
+gqs|국내|한국|코스트코·트레이더스 (GQ 기사)|2026-11|KRW|1000|행사가|https://www.gqkorea.co.kr/?p=411546
+lm|국내|한국|롯데마트 보틀벙커 (한국경제)|2026-11|KRW|1000|행사가|https://www.hankyung.com/article/202611106429g
+em11|국내|한국|이마트 (한국경제)|2026-11|KRW|1000|행사가|https://www.hankyung.com/article/202611106429g
+em5|국내|한국|이마트 와인장터|2026-05|KRW|1000|행사가|https://www.shinsegaegroupnewsroom.com/e-mart-hosts-largest-wine-market-of-the-first-half/
+em25|국내|한국|이마트 와인장터|2025-11|KRW|1000|행사가|https://www.shinsegaegroupnewsroom.com/emart-wine-fair-2025/
+g25|국내|한국|GQ 샴페인 기사|2025-05|KRW|1000|평소가|https://www.gqkorea.co.kr/2025/05/09/
+sd|국내|한국|신세계백화점 (이데일리)|2024-06|KRW|1000|행사가|https://www.edaily.co.kr/news/read?newsId=01275926638923032
+em24|국내|한국|이마트 (파이낸셜뉴스 등)|2024-05|KRW|1000|행사가|https://www.fnnews.com/news/202405151326117588
+em23|국내|한국|이마트 (레이디경향)|2023-05|KRW|1000|행사가|https://lady.khan.co.kr/cooking/article/202305181521001
+cc|국내|한국|코스트코 (블로그 onpc)|2018-12|KRW|1000|매장가|https://onpc.kr/6452252/
+lt|면세|한국 면세점|롯데면세점|2026-12|USD|1|행사가|https://kor.lottedfs.com/
+ltp|면세|한국 면세점|롯데면세점 정가|2026-12|USD|1|평소가|https://kor.lottedfs.com/
+sl|면세|한국 면세점|신라면세점|2026-12|USD|1|행사가|https://www.shilladfs.com/estore/kr/ko/b/domperigno
+gd|면세|한국 면세점|GQ 면세 와인 기사|2026-08|USD|1|행사가|https://www.gqkorea.co.kr/?p=392802
+ml|해외|미국|Millesima USA|2026-12|USD|1|매장가|https://www.millesima-usa.com/
+ml10|해외|미국|Millesima USA|2026-10|USD|1|매장가|https://www.millesima-usa.com/
+ws|해외|미국|Wine Spectator 출시가|2026-11|USD|1|출시가|https://top100.winespectator.com/
+avg|해외|세계 평균|Wine-Searcher 평균 (wine-intelligence)|2024-04|USD|1|평균가|https://wine-intelligence.com/
+wsk|해외|세계 평균|Wine-Searcher (이마트 자료)|2026-04|KRW|1000|평균가|https://www.shinsegaegroupnewsroom.com/e-mart-hosts-largest-wine-market-of-the-first-half/
+mf|해외|프랑스|Millesima.fr|2026-12|EUR|1|매장가|https://www.millesima.fr/
+id|해외|프랑스|iDealwine 추정가|2026-12|EUR|1|경매|https://www.idealwine.com/
+ida|해외|프랑스|iDealwine 경매 낙찰가|2026-06|EUR|1|경매|https://www.idealwine.com/public-files/auction-reports/Auction Report - June 2026.pdf
+jp|해외|일본|다카시마야 백화점|2026-12|JPY|1|매장가|https://www.takashimaya.co.jp/shopping/special/wine_region/A20890
+uk|해외|영국|코스트코 영국|2026-12|GBP|1|매장가|https://www.costco.co.uk/Wines-Spirits-Beer/Wines/Red-Wine/Marchesi-Antinori-Tignanello-2021-75cl/p/630471
+ukf|해외|영국|Fine Wine Direct|2026-12|GBP|1|매장가|https://www.finewinedirect.co.uk/collections/luxury-fine-wines?page=10
+wc|해외|미국|Wine.com|2026-12|USD|1|매장가|https://www.wine.com/list/list-napa-valley-icons/wine/1157-7155
+sf|해외|영국|셀프리지스 백화점|2026-12|GBP|1|매장가|https://www.selfridges.com/GB/en/cat/foodhall/wines-spirits/wine/
+mj|해외|영국|마제스틱 와인|2026-12|GBP|1|매장가|https://deliveroo.co.uk/menu/chelmsford/south-springfield/majestic-chelmsford?geohash=u10q6f81pxc7
+wc10|해외|미국|Wine.com|2026-10|USD|1|매장가|https://www.wine.com/list/standard-750ml/chile/red-wine/266-107171-124
+kpk|해외|포르투갈|Kopke Group 공식몰|2026-12|EUR|1|매장가|https://kopkegroupwineshop.com/products/vinho-do-porto-velhotes-ruby
+whp|해외|포르투갈|Wine House Portugal|2026-12|EUR|1|매장가|https://winehouseportugal.com/en/calem-port-wine/604-calem-velhotes-ruby-port-wine-the-porto-calem-is-a-true-ambassador-brand-of-port-wine-extremely-popular-calem-is-the-undisputed--5601077101048.html
+ld|해외|베트남|라도푸즈 공식몰|2026-12|VND|1|매장가|https://ladofoods.com.vn/vang-da-lat-export-red-wine-750-ml
+rtd|해외|베트남|Rượu Thủ Đức|2026-12|VND|1|매장가|https://ruouthuduc.vn/products/vang-da-lat-export-red-wine-750ml
+srd|해외|베트남|Shop Rượu Vang Đà Lạt|2026-12|VND|1|매장가|https://shopruouvangdalat.com/vang-da-lat-export-red-wine-750ml
+klk|해외|호주|Kilikanoon 공식몰|2026-12|AUD|1|매장가(품절)|https://kilikanoon.com.au/products/2018-blocks-road-cabernet-sauvignon
+nck|해외|호주|Nick's Wine Merchants|2026-12|AUD|1|매장가(품절)|https://www.nicks.com.au/products/2018-kilikanoon-blocks-road-cabernet-sauvignon
+bhw|해외|미국|Big Hammer Wines|2026-12|USD|1|매장가(품절)|https://www.bighammerwines.com/products/2018-kilikanoon-blocks-road-cabernet-sauvignon-clare-valley-australia
+vch|해외|미국|Vin Chicago|2026-12|USD|1|매장가(품절)|https://vinchicago.com/products/kilikanoon-blocks-road-clare-valley-cabernet-sauvignon-2018

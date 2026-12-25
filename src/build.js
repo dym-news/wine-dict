@@ -1,0 +1,60 @@
+// 자료(txt)와 화면(css, js)을 한 파일 index.html로 합칩니다.  실행: node build.js
+const fs=require('fs'),path=require('path'),rd=f=>fs.readFileSync(path.join(__dirname,f),'utf8').trim();
+const font=(n,f,w)=>`@font-face{font-family:"${n}";font-weight:${w};font-display:block;src:url(data:font/woff2;base64,${fs.readFileSync(path.join(__dirname,'font',f+'.woff2')).toString('base64')}) format("woff2")}\n`;
+const S=(n,t,x,temp,open,f)=>({n,t,x,temp,open,f});
+const STYLES={
+bdxL:S('보르도 왼쪽 강변 레드','R',[4,4,3,1],'16~18℃','어린 빈티지는 1~2시간 전에 열기',['소고기 안심 스테이크','양갈비 구이','비프 부르기뇽','콩테 치즈','미몰레트 치즈']),
+bdxR:S('보르도 오른쪽 강변 레드','R',[4,3,3,1],'16~18℃','1시간 전에 열기',['오리 콩피','한우 안심','트러플 리소토','카망베르 치즈']),
+cab:S('캘리포니아식 카베르네','R',[5,4,3,1],'16~18℃','30분~1시간 전에 열기',['립아이 스테이크','한우 채끝','수제 버거','숙성 체다 치즈','양갈비']),
+chcab:S('칠레 레드','R',[4,4,3,1],'16~18℃','30분 전에 열기',['LA갈비','양갈비','소고기 엠파나다','숙성 고다 치즈']),
+burR:S('부르고뉴 피노 누아','R',[2,2,4,1],'14~16℃','20분 전에 열기, 큰 잔 사용',['오리 가슴살 구이','로스트 치킨','양송이 버터볶음','브리 치즈']),
+newpn:S('신대륙 피노 누아','R',[3,2,4,1],'14~16℃','바로 마셔도 좋음',['훈제 오리','연어 스테이크','버섯 피자','닭갈비']),
+burW:S('오크 숙성 샤르도네','W',[4,0,3,1],'10~12℃','10분 전에 꺼내기',['랍스터 버터구이','가리비 관자','로스트 치킨','까르보나라']),
+chab:S('샤블리','W',[2,0,5,1],'8~10℃','차갑게 바로',['생굴','광어회','봉골레 파스타','염소 치즈']),
+sb:S('소비뇽 블랑','W',[2,0,5,1],'7~9℃','차갑게 바로',['생굴','새우 세비체','아스파라거스 구이','페타 치즈 샐러드']),
+ries:S('리슬링','W',[2,0,5,3],'7~9℃','차갑게 바로',['팟타이','간장게장','돼지고기 수육','연어 초밥']),
+itw:S('이탈리아 화이트','W',[2,0,4,1],'8~10℃','차갑게 바로',['봉골레 파스타','농어 구이','오징어 튀김','프로슈토 멜론']),
+champ:S('샴페인','S',[3,0,5,1],'8~10℃','차갑게, 넓은 화이트 잔도 좋음',['생굴','프라이드 치킨','캐비아 카나페','브리야 사바랭 치즈','새우 튀김']),
+cava:S('까바·스파클링','S',[2,0,4,1],'6~8℃','차갑게 바로',['감바스 알 아히요','하몽','감자튀김','오징어 튀김']),
+mosc:S('모스카토','D',[1,0,3,5],'6~8℃','차갑게 바로',['딸기 생크림 케이크','복숭아 타르트','리코타 치즈와 꿀']),
+rose:S('프로방스 로제','O',[2,1,4,1],'8~10℃','차갑게 바로',['니수아즈 샐러드','새우 구이','브라타 치즈와 토마토','하몽 멜론']),
+neb:S('네비올로','R',[4,5,5,1],'16~18℃','1~2시간 전에 열기, 큰 잔 사용',['트러플 타야린 파스타','소고기 와인찜','양갈비','파르미지아노 레지아노']),
+bru:S('브루넬로','R',[4,4,4,1],'16~18℃','1시간 전에 열기',['티본 스테이크','멧돼지 라구 파스타','페코리노 치즈','양고기 스튜']),
+chi:S('키안티','R',[3,3,4,1],'15~17℃','20분 전에 열기',['마르게리타 피자','라구 파스타','토마토 미트볼','페코리노 치즈']),
+stosc:S('슈퍼 투스칸','R',[4,4,3,1],'16~18℃','1시간 전에 열기',['소고기 탈리아타','라구 파스타','양갈비','페코리노 치즈']),
+rioja:S('리오하','R',[3,3,3,1],'15~17℃','20~30분 전에 열기',['새끼양 구이','하몽 이베리코','만체고 치즈','초리소']),
+ribera:S('리베라 델 두에로·토로','R',[4,4,3,1],'16~18℃','1시간 전에 열기',['새끼양 구이','한우 채끝','이베리코 목살','만체고 치즈']),
+mourv:S('모나스트렐','R',[4,3,2,1],'15~17℃','20~30분 전에 열기',['양꼬치','초리소','목살 구이','하몽']),
+prim:S('프리미티보','R',[5,3,3,2],'15~17℃','바로 마셔도 좋음',['라구 파스타','불고기','바비큐 폭립','고다 치즈']),
+zin:S('진판델 블렌드','R',[5,3,2,2],'15~17℃','20분 전에 열기',['바비큐 폭립','칠리 콘 카르네','페퍼로니 피자','훈제 치즈']),
+syr:S('북부 론 시라','R',[4,4,3,1],'16~18℃','1~2시간 전에 열기',['양갈비 허브구이','후추 스테이크','오리 구이','콩테 치즈']),
+srhone:S('남부 론 레드','R',[4,3,2,1],'15~17℃','30분~1시간 전에 열기',['양고기 스튜','프로방스식 오리구이','라타투이','카망베르 치즈']),
+shz:S('호주 쉬라즈','R',[5,4,3,1],'16~18℃','30분~1시간 전에 열기',['양갈비','바비큐 폭립','후추 스테이크','숙성 체다 치즈']),
+mal:S('말벡','R',[4,3,3,1],'16~18℃','30분 전에 열기',['숯불 소갈비','엠파나다','치미추리 스테이크','블루 치즈']),
+ruby:S('루비 포트','F',[4,3,3,5],'16~18℃','개봉 후 냉장 보관, 2~4주 안에',['다크 초콜릿','스틸턴 블루 치즈','체리 타르트']),
+auscab:S('호주 카베르네','R',[4,4,3,1],'16~18℃','30분~1시간 전에 열기',['양갈비','립아이 스테이크','숙성 체다 치즈']),
+viet:S('베트남 레드','R',[3,3,3,1],'16℃ 안팎','더운 날은 살짝 차게',['소고기 라롯 구이','돼지갈비 구이','비프 스테이크']),
+tawny:S('토니 포트','F',[4,2,3,5],'12~14℃','살짝 차게, 개봉 후 한두 달 가능',['스틸턴 블루 치즈','피칸 파이','크렘 브륄레','구운 아몬드']),
+saut:S('소테른','D',[5,0,4,5],'8~10℃','차갑게 바로',['푸아그라','로크포르 치즈','살구 타르트']),
+};
+const SRC={};for(const l of rd('sources.txt').split('\n')){const[k,ch,country,seller,ym,cur,mul,kind,url]=l.split('|');SRC[k]={ch,country,seller,ym,cur,kind,url:encodeURI(url),mul:+mul}}
+const yr=v=>v&&(v.length===4?v:(+v>40?'19':'20')+v);
+const P={};for(const l of (rd('prices.txt')+'\n'+rd('prices2.txt')).split('\n')){const[id,...a]=l.trim().split(' ');P[id]??=[];for(const x of a){let[body,url]=x.split('@@');const m=body.match(/^([a-z]+\d*):(.+)$/);if(!m||!SRC[m[1]])throw Error('가격 줄 오류 '+id+' '+x);let rest=m[2],item='';if(rest.includes('@'))[rest,item]=rest.split('@');
+  for(const q of rest.split(',')){const[v,p]=q.includes('/')?q.split('/'):['',q],n=Math.round(+p*SRC[m[1]].mul*100)/100;if(!(n>0))throw Error('숫자 오류 '+id+' '+x);const r=[m[1],yr(v)||'',n];if(url||item)r.push(url||'https://dailyshot.co/m/item/'+item);P[id].push(r)}}}
+const VINT={};for(const l of rd('vintage.txt').split('\n')){const[k,n,s]=l.split('|');VINT[k]={n,y:s.split(' ').map(x=>{const[y,v]=x.split(':');return[+yr(y),+v]})}}
+let b=0;const W=[];for(const l of rd('wines.txt').split('\n')){if(l[0]==='#'){b=+l[1];continue}const[id,ko,en,st,c,r,g,vk,d,f,al,x7,x8]=l.split('|');const s=STYLES[st];if(!s)throw Error('스타일 없음 '+id+st);if(!P[id])throw Error('가격 없음 '+id);
+  let gr='',lg='';for(const z of[x7,x8])if(z){if(/^[\d,]+$/.test(z))gr=z;else lg=z}const x=[...s.x];gr.split(',').forEach((v,i)=>{if(v!=='')x[i]=+v});
+  W.push({id,b,ko,en,st,t:s.t,c,r,g,vk,d,f:f.split(';'),al,lg,x,p:P[id]})}
+for(const k in STYLES){delete STYLES[k].x;delete STYLES[k].t}for(const k in SRC)delete SRC[k].mul;
+for(const w of W){const u=new Set();w.p=w.p.filter(p=>{const k=p.slice(0,3).join();return u.has(k)?false:u.add(k)})}
+for(const id in P)if(!W.some(w=>w.id===id))throw Error('모르는 와인 '+id);
+module.exports={W,SRC,VINT};
+const VER='1.4';
+const js=`const VER='${VER}';\nconst WINES=${JSON.stringify(W)};\nconst SRC=${JSON.stringify(SRC)};\nconst VINT=${JSON.stringify(VINT)};\nconst STYLES=${JSON.stringify(STYLES)};\n${rd('study.js')}\n${rd('art.js')}\n${rd('app.js')}`.replace(/<\/script/g,'<\\/script');
+const html=`<!DOCTYPE html>\n<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>나만의 와인 백과사전</title><meta name="claude:search" content="와인 200종의 국내·면세·해외 가격 그래프, 맛 등급, 안주, 빈티지와 와인 공부 페이지"><meta name="format-detection" content="telephone=no"><style>\n${font('Pre','ui','45 920')}${font('Buri','title','700')}${rd('design.css')}\n</style></head><body><main id="app"></main><nav aria-label="메뉴"><div></div></nav><div id="toast" role="status"></div><script>\n${js}\n</script></body></html>`;
+const out=path.join(__dirname,'../out'),web=path.join(out,'web');fs.mkdirSync(web,{recursive:true});fs.writeFileSync(path.join(out,'index.html'),html);
+/* 웹앱용: 홈 화면에 추가할 수 있고 스스로 업데이트되는 같은 화면 */
+const head='<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" media="(prefers-color-scheme:light)" content="#E4D8EE"><meta name="theme-color" media="(prefers-color-scheme:dark)" content="#2D1F36"><meta name="robots" content="noindex"><script>window.WEBAPP=1</script>';
+fs.writeFileSync(path.join(web,'index.html'),html.replace('<style>',()=>head+'<style>'));
+for(const f of['sw.js','manifest.webmanifest','icon-192.png','icon-512.png'])fs.copyFileSync(path.join(__dirname,'web',f),path.join(web,f));fs.writeFileSync(path.join(web,'.nojekyll'),'');
+if(require.main===module)console.log('와인',W.length,'가격',W.reduce((s,w)=>s+w.p.length,0),'크기',Math.round(html.length/1024)+'KB');
