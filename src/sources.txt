@@ -60,3 +60,4 @@ ejp|국내|한국|이마트 정상가 (아시아경제)|2026-06|KRW|1000|평소�
 en|국내|한국|이마트 와인장터 (아시아경제)|2026-11|KRW|1000|행사가|https://view.asiae.co.kr/article/2026112616074367656
 ef|국내|한국|이마트 와인장터 (팬마음 글)|2026-05|KRW|1000|행사가|https://fanmaum.com/community/info-sharing/130229207
 bb|국내|한국|롯데마트 보틀벙커 (아시아경제)|2026-11|KRW|1000|행사가|https://view.asiae.co.kr/article/2026110917153802495
+dxcn|국내|한국|CU (데일리샷)|2026-11|KRW|1000|매장가|https://dailyshot.co/

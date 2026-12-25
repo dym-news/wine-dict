@@ -219,3 +219,153 @@ g7 dx:7.9~G7 dxm:8.4~G7 dxc:9.9~G7
 gaffeliere dx:18/199.9~가플리에르 dx:16/213~가플리에르
 clercmilon dx:279~클레르_밀롱
 rayas dx:10/5500~샤또네프_뒤_파프
+kunung dx:39.9~펜폴즈 dxc:25.5~펜폴즈
+maxshz dx:53,45,21/50~펜폴즈 dxc:42~펜폴즈
+bin138 dx:79.2~펜폴즈 dxm:92~펜폴즈
+bin389 dx:22/141,24/154~펜폴즈
+yattarna dx:365~펜폴즈 dxs:19/197.464~펜폴즈
+prisoner dx:87,95,108,19/99~프리즈너
+decoycab dx:55~덕혼 dxm:41.5~덕혼
+decoymer dx:52.4,51,22/55~덕혼 dxm:41.5~덕혼
+duckmer dx:119,21/105~덕혼
+duckcab dx:145~나파_밸리_까베르네_소비뇽 dxs:22/86.604~나파_밸리_까베르네_소비뇽
+paraduxx dx:109,21/90~덕혼
+goldeneye dx:129~덕혼
+threepalms dx:310~덕혼
+canvasback dx:77~덕혼
+angels dx:38,38.7~투핸즈 dxc:40.4~투핸즈
+gnarly dx:38~투핸즈
+sexybeast dx:35~투핸즈 dxc:40.4~투핸즈
+bella dx:74.9~투핸즈 dxc:102.2~투핸즈
+tommasi dx:79.9,21/85~아마로네 dxm:158~아마로네
+cesari dx:78~아마로네 dxm:88~아마로네
+costasera dx:161~아마로네
+zenato dx:20/183,18/170~아마로네
+allegrini dx:18/180~아마로네
+bertani dx:275~아마로네
+dalforno dx:790~아마로네
+bricco dx:30.9,41~모스카토
+saracco dx:35~모스카토
+viettimos dx:32~모스카토 dxm:29.9~모스카토
+canti dx:14.8~모스카토 dxm:16.9~모스카토
+villam dx:29.9~빌라_엠 dxm:23.9~빌라_엠
+rosaregale dx:34.9,34~반피
+lagioiosa dx:30~프로세코 dxm:37.9~프로세코
+freixenet dx:29.9~프로세코
+cadelb dx:92~프란치아코르타
+taitt dx:87,86.9,94~떼땅져
+nocturne dx:103~떼땅져
+comtes dx:06/472,05/599,07/494,13/490,11/599,13/417~떼땅져
+piper dx:81,73.9~파이퍼_하이직 dxm:99~파이퍼_하이직 dxs:42.995~파이퍼_하이직
+rare dx:13/399,08/686,390~파이퍼_하이직 dxs:13/241.597~파이퍼_하이직
+belle dx:248.9,239,14/249,16/320,12/420,13/298~페리에_주에 dxm:268~페리에_주에
+gossetro dx:136~고세 dxc:142.3~고세 dxm:149~고세
+celebris dx:553~고세
+aob dx:650,490~아르망_드_브리냑
+deutz dx:139~샴페인_브뤼
+bdrch dx:145~샴페인_브뤼
+fevre dx:57.9,65~샤블리
+jadotch dx:49.9,51~샤블리
+brocard dx:58~샤블리
+latchard dx:39.9,56.9~루이_라뚜르
+pouilly dx:24/86~루이_라뚜르
+cortonch dx:18/580~루이_라뚜르
+faivmeur dx:198~뫼르소
+girmeur dx:232~뫼르소
+coche dx:23/2090~뫼르소
+ffaiv dx:45~뉴질랜드_피노_누아
+jadotgev dx:139~즈브레_샹베르탱
+lambrays dx:18/1390~샤또_그랑_크뤼_클라세
+sangre dx:19.9~토레스 dxm:24.8~토레스
+grancoronas dx:30~토레스
+celeste dx:44.9~토레스
+manso dx:95~토레스
+purple dx:169~몬테스_퍼플_앤젤
+maxres dx:31~에라주리즈
+donmax dx:18/165,19/191.7,190,10/240~에라주리즈
+kai dx:20/196~에라주리즈
+bici dx:15.8~코노_수르
+cssv dx:36.8,29.9~코노_수르 dxm:39~코노_수르
+ocio dx:160~코노_수르
+meiomi dx:55~메이오미
+kjchard dx:34~켄달_잭슨 dxm:41~켄달_잭슨 dxs:23.147~켄달_잭슨
+kjgrand dx:45~켄달_잭슨 dxm:58.9~켄달_잭슨 dxs:23/31.564~켄달_잭슨
+riscal dx:49.9~리스칼
+riscalgr dx:129~리스칼
+pesquera dx:44.8~리베라_델_두에로
+tintafina dx:53~리베라_델_두에로 dxc:39~리베라_델_두에로 dxm:90~리베라_델_두에로
+machoman dx:36.8~카농
+arzuaga dx:79~리베라_델_두에로
+camins dx:23/49.9,47.9~프리오랏
+terrasses dx:94~프리오랏 dxm:94~프리오랏
+unicoesp dx:1050~리베라_델_두에로
+mcadet dx:24~무똥_까데
+mcblanc dx:17.8,25.4~무똥_까데 dxm:24.9~무똥_까데
+nathaniel dx:75~칼롱_세귀르
+beych dx:22/249,21/270,19/279,17/290,18/299~베이슈벨
+amiral dx:100~베이슈벨
+smith dx:11/259,21/228~스미스_오_라피트 dxs:14/176.762~스미스_오_라피트
+smithb dx:23/339.9,21/358,23/398,19/370,20/345~스미스_오_라피트
+pape dx:20/199~파프_클레망
+calon dx:334.5,319,21/279,23/229.9,23/289,22/399,19/399~칼롱_세귀르
+marqcalon dx:89.9~칼롱_세귀르
+pavrouge dx:20/950,23/359.9~파비용_루즈
+grove dx:21.7,28~소비뇽_블랑_말보로 dxc:19.8,26.6~소비뇽_블랑_말보로 dxm:24.9~소비뇽_블랑_말보로
+brancott dx:20~소비뇽_블랑_말보로 dxc:21.9~소비뇽_블랑_말보로 dxm:21,23.9~소비뇽_블랑_말보로
+ifrati dx:35.9,34.8~카농
+rjack dx:30~뉴질랜드_피노_누아
+hahn dx:32~뉴질랜드_피노_누아 dxm:32.9~뉴질랜드_피노_누아
+aubon dx:59~뉴질랜드_피노_누아
+remole dx:24~프레스코발디
+nipoz dx:49~프레스코발디
+vecchie dx:60~프레스코발디 dxm:45~프레스코발디
+montesodi dx:99~프레스코발디 dxc:87.2~프레스코발디 dxm:121~프레스코발디
+castigli dx:53~프레스코발디 dxc:42~프레스코발디
+castelg dx:118~프레스코발디
+mormoreto dx:170~프레스코발디 dxc:134.7~프레스코발디
+banficc dx:42~반피
+banfibru dx:102~반피
+poggiomura dx:165~반피
+poggiooro dx:13/300~반피
+marchese dx:79.9,80.9~안티노리
+bramito dx:52~보카스텔
+rapaio dx:35.9,31~프리미티보_디_만두리아 dxm:46~프리미티보_디_만두리아
+zolla dx:42~프리미티보_디_만두리아 dxm:39.5~프리미티보_디_만두리아
+recio dx:29.9,30.2~마츠
+viejo dx:62,60.4~마츠
+drl dx:19.9,22/19.8~닥터_루젠
+blueslate dx:38~닥터_루젠
+trimbach dx:45~리슬링
+eroica dx:11/62~리슬링 dxc:47.6~리슬링
+gunmetal dxm:33.5~리슬링
+sandruby dx:32~샌드맨
+sand10 dx:84.9~샌드맨
+guigcdp dx:99~파프_클레망
+cellier dx:67,59.9~파프_클레망
+vieuxtel dx:22/119~파프_클레망
+hommage dx:990~보카스텔
+icew dx:37~아이스와인
+royaltok dx:49~토카이
+grandtok dx:94.5~토카이
+girard dx:89~나파_밸리_까베르네_소비뇽
+phelpsn dx:22/145,149~나파_밸리_까베르네_소비뇽
+heitzn dx:195~나파_밸리_까베르네_소비뇽
+td9 dx:200~나파_밸리_까베르네_소비뇽
+othello dx:19/150,18/108~도미누스
+napanook dx:320~도미누스
+brunate dx:19/245~체레토
+nebbern dx:79.9~체레토
+abstract dxn:88~오린_스위프트 dxcn:84.7~오린_스위프트
+machete dxn:89.9,99,20/93~오린_스위프트
+palermo dxn:99,89.7,22/135~오린_스위프트
+mercury dxn:269~오린_스위프트
+manneq dxn:143~오린_스위프트
+mission dx:07/599~라_미숑_오_브리옹
+duhart dx:251,21/240,18/251~뒤아르_밀롱
+troplong dx:259~트로플롱_몽도
+ardanza dx:16/89~라_리오하_알타
+alberdi dx:53~라_리오하_알타
+arana dx:16/99,110~라_리오하_알타
+rioja904 dx:189~라_리오하_알타
+rioja890 dx:430~라_리오하_알타
+winston dx:18/424.9,439,18/429~윈스턴_처칠
