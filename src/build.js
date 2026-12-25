@@ -1,5 +1,5 @@
 // 자료(txt)와 화면(css, js)을 한 파일 index.html로 합칩니다.  실행: node build.js
-const fs=require('fs'),path=require('path'),rd=f=>fs.readFileSync(path.join(__dirname,f),'utf8').trim();
+const fs=require('fs'),path=require('path'),rd=f=>fs.readFileSync(path.join(__dirname,f),'utf8').replace(/\r/g,'').trim();
 const font=(n,f,w)=>`@font-face{font-family:"${n}";font-weight:${w};font-display:block;src:url(data:font/woff2;base64,${fs.readFileSync(path.join(__dirname,'font',f+'.woff2')).toString('base64')}) format("woff2")}\n`;
 const S=(n,t,x,temp,open,f)=>({n,t,x,temp,open,f});
 const STYLES={
@@ -39,8 +39,8 @@ saut:S('소테른','D',[5,0,4,5],'8~10℃','차갑게 바로',['푸아그라','�
 };
 const SRC={};for(const l of rd('sources.txt').split('\n')){const[k,ch,country,seller,ym,cur,mul,kind,url]=l.split('|');SRC[k]={ch,country,seller,ym,cur,kind,url:encodeURI(url),mul:+mul}}
 const yr=v=>v&&(v.length===4?v:(+v>40?'19':'20')+v);
-const P={};for(const l of (rd('prices.txt')+'\n'+rd('prices2.txt')).split('\n')){const[id,...a]=l.trim().split(' ');P[id]??=[];for(const x of a){let[body,url]=x.split('@@');const m=body.match(/^([a-z]+\d*):(.+)$/);if(!m||!SRC[m[1]])throw Error('가격 줄 오류 '+id+' '+x);let rest=m[2],item='';if(rest.includes('@'))[rest,item]=rest.split('@');
-  for(const q of rest.split(',')){const[v,p]=q.includes('/')?q.split('/'):['',q],n=Math.round(+p*SRC[m[1]].mul*100)/100;if(!(n>0))throw Error('숫자 오류 '+id+' '+x);const r=[m[1],yr(v)||'',n];if(url||item)r.push(url||'https://dailyshot.co/m/item/'+item);P[id].push(r)}}}
+const P={};for(const l of (rd('prices.txt')+'\n'+rd('prices2.txt')).split('\n')){const[id,...a]=l.trim().split(' ');P[id]??=[];for(const x of a){let[body,url]=x.split('@@'),sq='';[body,sq]=body.split('~');const m=body.match(/^([a-z]+\d*):(.+)$/);if(!m||!SRC[m[1]])throw Error('가격 줄 오류 '+id+' '+x);let rest=m[2],item='';if(rest.includes('@'))[rest,item]=rest.split('@');
+  for(const q of rest.split(',')){const[v,p]=q.includes('/')?q.split('/'):['',q],n=Math.round(+p*SRC[m[1]].mul*100)/100;if(!(n>0))throw Error('숫자 오류 '+id+' '+x);const r=[m[1],yr(v)||'',n];if(url||item||sq)r.push(url||(item?'https://dailyshot.co/m/item/'+item:'~'+sq.replace(/_/g,' ')));P[id].push(r)}}}
 const VINT={};for(const l of rd('vintage.txt').split('\n')){const[k,n,s]=l.split('|');VINT[k]={n,y:s.split(' ').map(x=>{const[y,v]=x.split(':');return[+yr(y),+v]})}}
 let b=0;const W=[];for(const l of rd('wines.txt').split('\n')){if(l[0]==='#'){b=+l[1];continue}const[id,ko,en,st,c,r,g,vk,d,f,al,x7,x8]=l.split('|');const s=STYLES[st];if(!s)throw Error('스타일 없음 '+id+st);if(!P[id])throw Error('가격 없음 '+id);
   let gr='',lg='';for(const z of[x7,x8])if(z){if(/^[\d,]+$/.test(z))gr=z;else lg=z}const x=[...s.x];gr.split(',').forEach((v,i)=>{if(v!=='')x[i]=+v});
@@ -49,12 +49,14 @@ for(const k in STYLES){delete STYLES[k].x;delete STYLES[k].t}for(const k in SRC)
 for(const w of W){const u=new Set();w.p=w.p.filter(p=>{const k=p.slice(0,3).join();return u.has(k)?false:u.add(k)})}
 for(const id in P)if(!W.some(w=>w.id===id))throw Error('모르는 와인 '+id);
 module.exports={W,SRC,VINT};
-const VER='1.4';
+const VER='1.5';
 const js=`const VER='${VER}';\nconst WINES=${JSON.stringify(W)};\nconst SRC=${JSON.stringify(SRC)};\nconst VINT=${JSON.stringify(VINT)};\nconst STYLES=${JSON.stringify(STYLES)};\n${rd('study.js')}\n${rd('art.js')}\n${rd('app.js')}`.replace(/<\/script/g,'<\\/script');
 const html=`<!DOCTYPE html>\n<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>나만의 와인 백과사전</title><meta name="claude:search" content="와인 200종의 국내·면세·해외 가격 그래프, 맛 등급, 안주, 빈티지와 와인 공부 페이지"><meta name="format-detection" content="telephone=no"><style>\n${font('Pre','ui','45 920')}${font('Buri','title','700')}${rd('design.css')}\n</style></head><body><main id="app"></main><nav aria-label="메뉴"><div></div></nav><div id="toast" role="status"></div><script>\n${js}\n</script></body></html>`;
+// 앱 파일은 out/web에 만들고, 저장소 폴더라면 맨 위 폴더에도 바로 덮어씁니다
 const out=path.join(__dirname,'../out'),web=path.join(out,'web');fs.mkdirSync(web,{recursive:true});fs.writeFileSync(path.join(out,'index.html'),html);
 /* 웹앱용: 홈 화면에 추가할 수 있고 스스로 업데이트되는 같은 화면 */
 const head='<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" media="(prefers-color-scheme:light)" content="#E4D8EE"><meta name="theme-color" media="(prefers-color-scheme:dark)" content="#2D1F36"><meta name="robots" content="noindex"><script>window.WEBAPP=1</script>';
 fs.writeFileSync(path.join(web,'index.html'),html.replace('<style>',()=>head+'<style>'));
 for(const f of['sw.js','manifest.webmanifest','icon-192.png','icon-512.png'])fs.copyFileSync(path.join(__dirname,'web',f),path.join(web,f));fs.writeFileSync(path.join(web,'.nojekyll'),'');
+if(fs.existsSync(path.join(__dirname,'../.git')))for(const f of fs.readdirSync(web))fs.copyFileSync(path.join(web,f),path.join(__dirname,'..',f));
 if(require.main===module)console.log('와인',W.length,'가격',W.reduce((s,w)=>s+w.p.length,0),'크기',Math.round(html.length/1024)+'KB');

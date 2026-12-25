@@ -48,3 +48,15 @@ klk|해외|호주|Kilikanoon 공식몰|2026-12|AUD|1|매장가(품절)|https://k
 nck|해외|호주|Nick's Wine Merchants|2026-12|AUD|1|매장가(품절)|https://www.nicks.com.au/products/2018-kilikanoon-blocks-road-cabernet-sauvignon
 bhw|해외|미국|Big Hammer Wines|2026-12|USD|1|매장가(품절)|https://www.bighammerwines.com/products/2018-kilikanoon-blocks-road-cabernet-sauvignon-clare-valley-australia
 vch|해외|미국|Vin Chicago|2026-12|USD|1|매장가(품절)|https://vinchicago.com/products/kilikanoon-blocks-road-clare-valley-cabernet-sauvignon-2018
+dx|국내|한국|데일리샷 입점 매장|2026-12|KRW|1000|매장가|https://dailyshot.co/
+dxn|국내|한국|데일리샷 입점 매장|2026-11|KRW|1000|매장가|https://dailyshot.co/
+dxc|국내|한국|CU (데일리샷)|2026-12|KRW|1000|매장가|https://dailyshot.co/
+dxm|국내|한국|이마트24 (데일리샷)|2026-12|KRW|1000|매장가|https://dailyshot.co/
+dxd|면세|한국 면세점|면세점 (데일리샷 표시)|2026-12|USD|1|행사가|https://dailyshot.co/
+dxk|면세|한국 면세점|면세점 (데일리샷 표시)|2026-12|KRW|1000|행사가|https://dailyshot.co/
+dxs|면세|한국 면세점|신라면세점 (데일리샷)|2026-12|KRW|1000|행사가|https://dailyshot.co/
+ej|국내|한국|이마트 와인장터 (아시아경제)|2026-06|KRW|1000|행사가|https://view.asiae.co.kr/article/2026061110154855436
+ejp|국내|한국|이마트 정상가 (아시아경제)|2026-06|KRW|1000|평소가|https://view.asiae.co.kr/article/2026061110154855436
+en|국내|한국|이마트 와인장터 (아시아경제)|2026-11|KRW|1000|행사가|https://view.asiae.co.kr/article/2026112616074367656
+ef|국내|한국|이마트 와인장터 (팬마음 글)|2026-05|KRW|1000|행사가|https://fanmaum.com/community/info-sharing/130229207
+bb|국내|한국|롯데마트 보틀벙커 (아시아경제)|2026-11|KRW|1000|행사가|https://view.asiae.co.kr/article/2026110917153802495

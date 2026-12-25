@@ -31,7 +31,8 @@ const krw=(p,c)=>c==='KRW'?p:p*DB.fx[c];
 const byId=Object.fromEntries(WINES.map(w=>[w.id,w]));
 const TYPE_KO={R:'레드',W:'화이트',O:'로제',S:'스파클링',D:'스위트',F:'주정강화'};
 const BANDS=['','10만원 미만','10~20만원','20~50만원','50만원 이상'];
-const pricesOf=w=>w.p.map(([s,v,p,u])=>({...SRC[s],v,p,url:u||SRC[s].url})).concat(DB.prices.filter(x=>x.wid===w.id).map(x=>({...x,mine:true,kind:'내가 본 가격',seller:x.seller||'직접 입력'})));
+const DSQ='https://dailyshot.co/m/search/result?q=';  // ~로 시작하는 출처는 데일리샷 검색 결과
+const pricesOf=w=>w.p.map(([s,v,p,u])=>({...SRC[s],v,p,url:u?u[0]==='~'?DSQ+encodeURIComponent(u.slice(1)):u:SRC[s].url})).concat(DB.prices.filter(x=>x.wid===w.id).map(x=>({...x,mine:true,kind:'내가 본 가격',seller:x.seller||'직접 입력'})));
 const monthsAgo=ym=>{const[y,m]=ym.split('-').map(Number),d=new Date();return(d.getFullYear()-y)*12+d.getMonth()+1-m};
 const REC=24;                                   // 최근 몇 개월을 '지금 시세'로 볼지
 const homePrices=w=>pricesOf(w).filter(x=>x.ch==='국내'&&monthsAgo(x.ym)<=REC);
@@ -39,13 +40,13 @@ const rep=w=>med(homePrices(w).map(x=>x.p));      // 국내 대표가(가운데 
 const vMax=w=>{const y=pricesOf(w).filter(x=>x.ch==='국내'&&x.v&&monthsAgo(x.ym)<=REC).sort((a,b)=>b.p-a.p);return y.length>1&&y.some(x=>x.v!==y[0].v&&x.p<y[0].p)&&!y.some(x=>x.v!==y[0].v&&x.p===y[0].p)?y[0]:null};
 /* 목록에 보일 값: 최근 국내가가 없으면 옛 국내가, 그것도 없으면 해외·경매가 */
 const shown=w=>{const r=rep(w);if(r)return[r,''];const ps=pricesOf(w),o=ps.filter(x=>x.ch==='국내').sort((a,b)=>b.ym.localeCompare(a.ym))[0];if(o)return[o.p,o.ym.replace('-','.')+' 국내'];const f=ps.filter(x=>x.ch==='해외');return f.length?[med(f.map(x=>krw(x.p,x.cur))),f.every(x=>x.kind==='경매')?'해외 경매':'해외']:[null,'']};
-/* 싼 편/비싼 편 기준: 가격 4개·판매처 3곳 이상이면 하위·상위 1/4, 부족하면 실제 가격 범위에 15% 여유 */
+/* 싼 편/비싼 편 기준: 가격 4개 이상이면 하위·상위 1/4(판매처 3곳 미만이면 '대략'), 부족하면 실제 가격 범위에 15% 여유 */
 function basis(w,v){
   let a=homePrices(w),same=v?a.filter(x=>x.v===v):[];
   if(same.length)a=same;
   if(!a.length)return null;
-  const p=a.map(x=>x.p),sellers=new Set(a.map(x=>x.seller.split(' ')[0])).size,firm=p.length>=4&&sellers>=3;
-  return{lo:nice(firm?quant(p,.25):Math.min(...p)*.85),hi:nice(firm?quant(p,.75):Math.max(...p)*1.15),n:p.length,sellers,firm,same:same.length>0};
+  const p=a.map(x=>x.p),sellers=new Set(a.map(x=>x.seller.split(' ')[0])).size,many=p.length>=4,firm=many&&sellers>=3;
+  return{lo:nice(many?quant(p,.25):Math.min(...p)*.85),hi:nice(many?quant(p,.75):Math.max(...p)*1.15),n:p.length,sellers,many,firm,same:same.length>0};
 }
 const overseas=w=>pricesOf(w).filter(x=>x.ch==='해외'&&x.kind!=='경매'&&monthsAgo(x.ym)<=36);
 
@@ -186,7 +187,7 @@ function vWine(id){
   svg.addEventListener('click',pickPt);svg.addEventListener('pointermove',e=>e.pointerType==='mouse'&&pickPt(e));
   const judge=()=>{const v=$('#pv')?.value||'',b=basis(w,v),c=$('#pc').value,raw=parseFloat($('#pp').value),p=raw>0?krw(raw,c):0;
     const at=b&&p?Math.min(97,Math.max(3,p<=b.lo?p/b.lo*31:p<b.hi?31+(p-b.lo)/(b.hi-b.lo)*38:69+(p-b.hi)/b.hi*31)):0;
-    $('#gz').innerHTML=b?`<div class="gauge num"><span class="ct" style="left:31%">${won(b.lo)}</span><span class="ct" style="left:69%">${won(b.hi)}</span><div class="tr"><i></i><i></i><i></i></div>${p?`<span class="me" style="left:${at}%"></span>`:''}<div class="gl"><span>싼 편</span><span>보통</span><span>비싼 편</span></div></div><p class="cap" style="margin-top:8px">${b.firm?`최근 2년 국내 가격 ${b.n}건, 판매처 ${b.sellers}곳 기준`:`국내 가격이 ${b.n}건뿐이라 대략적인 기준입니다`}${b.same?` · ${v}년산`:''}</p>`:`<p class="sm mut" style="margin:0">최근 2년 국내 가격이 없어 기준을 만들 수 없습니다. 가격을 넣으면 해외 가격과 비교해 드립니다.</p>`;
+    $('#gz').innerHTML=b?`<div class="gauge num"><span class="ct" style="left:31%">${won(b.lo)}</span><span class="ct" style="left:69%">${won(b.hi)}</span><div class="tr"><i></i><i></i><i></i></div>${p?`<span class="me" style="left:${at}%"></span>`:''}<div class="gl"><span>싼 편</span><span>보통</span><span>비싼 편</span></div></div><p class="cap" style="margin-top:8px">${b.firm?`최근 2년 국내 가격 ${b.n}건, 판매처 ${b.sellers}곳 기준`:b.many?`국내 가격 ${b.n}건, 판매처 ${b.sellers}곳 기준이라 대략적입니다`:`국내 가격이 ${b.n}건뿐이라 대략적인 기준입니다`}${b.same?` · ${v}년산`:''}</p>`:`<p class="sm mut" style="margin:0">최근 2년 국내 가격이 없어 기준을 만들 수 없습니다. 가격을 넣으면 해외 가격과 비교해 드립니다.</p>`;
     const el=$('#vd');if(!p){el.innerHTML='';return}
     const rel=ov?p/ov:null,rt=rel?`해외 가격의 ${rel.toFixed(1)}배입니다.`:'';
     if(!b){const a=auc.length?med(auc.map(x=>krw(x.p,x.cur))):null;el.innerHTML=`<div class="verdict"><b>판단 보류</b>${rt||(a?`경매가 가운데 값 ${won(a)}의 ${(p/a).toFixed(1)}배입니다.`:'비교할 가격이 없습니다.')}</div>`;return}
