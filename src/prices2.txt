@@ -210,3 +210,12 @@ masseto dx:3000~마세토 dx:22/2290~마세토 dx:22/1580~마세토 dx:21/2030~�
 gosset dx:145~고세
 lagrange dx:09/125~라그랑주 dx:17/139~라그랑주 dx:14/139~라그랑주
 conosur20 dx:39.9~코노_수르
+maslaplana dx:16/119~마스_라_플라나 dxm:115~마스_라_플라나 dxc:112.2~마스_라_플라나
+bin28 dx:22/79~빈_28 dx:23/89~빈_28 dxs:23/51.226~빈_28
+numanthia dx:71.5~누만시아
+sandeman20 dx:149~샌드맨
+matsu dx:19.9~마츠 dx:20.6~마츠
+g7 dx:7.9~G7 dxm:8.4~G7 dxc:9.9~G7
+gaffeliere dx:18/199.9~가플리에르 dx:16/213~가플리에르
+clercmilon dx:279~클레르_밀롱
+rayas dx:10/5500~샤또네프_뒤_파프
