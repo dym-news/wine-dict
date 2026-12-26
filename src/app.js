@@ -71,7 +71,7 @@ function search(q){
 const haveN=id=>DB.cellar.reduce((s,c)=>s+(c.wid===id?c.n:0),0);
 
 /* ===== 화면 조각 ===== */
-const rowHtml=(w,extra,price,note)=>{let p=price;const hv=haveN(w.id);if(p===undefined)[p,note]=shown(w);return`<li><a class="w" href="#/w/${w.id}">${bottle(w)}<span class="grow"><b>${esc(w.ko)}</b><span class="m">${hv?`<em class="own">보유 ${hv}병</em>`:''}${extra||esc(w.c+' · '+w.r)}</span></span><span class="p num">${p?won(p):'<span class="xs">가격 미확인</span>'}${note?`<span class="xs">${note}</span>`:''}</span></a></li>`};
+const rowHtml=(w,extra,price,note)=>{let p=price;const hv=haveN(w.id);if(p===undefined)[p,note]=shown(w);return`<li><a class="w" href="#/w/${w.id}">${bottle(w)}<span class="grow"><b>${esc(w.ko)}</b><span class="m">${hv?`<em class="own">보유 ${hv}병</em>`:''}${extra||(w.vv?`<em class="vv num">비비노 ${w.vv.toFixed(1)}</em>`:'')+esc(w.c+' · '+w.r)}</span></span><span class="p num">${p?won(p):'<span class="xs">가격 미확인</span>'}${note?`<span class="xs">${note}</span>`:''}</span></a></li>`};
 const shelf=a=>a.length?`<div class="shelf">${a.map(w=>{const[p,n]=shown(w);return`<a href="#/w/${w.id}"><span class="bx">${bottle(w)}</span><b>${esc(w.ko)}</b><span class="num">${p?won(p):'가격 미확인'}${n?`<br>${n}`:''}</span></a>`}).join('')}</div>`:'';
 const stars=n=>`<span class="st" aria-label="별점 ${n}점">${'★'.repeat(n)}</span><span class="st0" aria-hidden="true">${'★'.repeat(5-n)}</span>`;
 const pm=(id,step)=>[`<button type="button" class="pm" data-step="-${step}" data-for="${id}" aria-label="줄이기">${ic('minus')}</button>`,`<button type="button" class="pm" data-step="${step}" data-for="${id}" aria-label="늘리기">${ic('plus')}</button>`];
@@ -104,8 +104,9 @@ const syncSel=()=>$$('select').forEach(s=>s.btn&&(s.btn.firstChild.textContent=s
 document.addEventListener('change',syncSel);
 
 /* ===== 1. 찾기 ===== */
-const F={own:false,q:'',band:0,type:'',country:'',sort:'band'},SORTS={band:'가격대순',low:'낮은 가격순',high:'높은 가격순',name:'이름순'};
-const pass=(w,skip)=>(!F.own||haveN(w.id)>0)&&(skip==='band'||!F.band||w.b===F.band)&&(skip==='type'||!F.type||w.t===F.type)&&(skip==='country'||!F.country||w.c===F.country);
+const VMIN=4;                                    // '비비노 4.0+' 버튼 기준
+const F={own:false,viv:false,q:'',band:0,type:'',country:'',sort:'band'},SORTS={band:'가격대순',low:'낮은 가격순',high:'높은 가격순',viv:'비비노 평점순',name:'이름순'};
+const pass=(w,skip)=>(!F.own||haveN(w.id)>0)&&(!F.viv||w.vv>=VMIN)&&(skip==='band'||!F.band||w.b===F.band)&&(skip==='type'||!F.type||w.t===F.type)&&(skip==='country'||!F.country||w.c===F.country);
 function vHome(){
   $('#app').innerHTML=`<div class="hd top band" style="padding-bottom:6px"><div class="row btw"><h1>와인 백과사전</h1>${cmpBtn()}</div></div>
   <div class="find band"><label class="sf">${ic('search')}<input type="search" id="q" placeholder="이름, 산지, 품종으로 찾기" value="${esc(F.q)}" aria-label="와인 검색" autocomplete="off" enterkeyhint="search"><button class="x" id="qx" type="button" aria-label="지우기">${ic('x')}</button></label></div>
@@ -118,19 +119,20 @@ function vHome(){
 function drawFilters(hit){
   const n=(k,v)=>hit.filter(w=>pass(w,k)&&(!v||(k==='band'?w.b:w.c)===v)).length;
   $('.kinds').classList.toggle('pick',!!F.type);$$('[data-type]').forEach(b=>b.setAttribute('aria-pressed',F.type===b.dataset.type));
-  const up=()=>{drawList();toList()},on=F.band||F.country||F.type||F.sort!=='band'||F.own;
-  $('#fb').innerHTML=`${on?`<button class="fc re" id="clr0" aria-label="조건 모두 풀기">${ic('reset')}</button>`:''}<button class="fc ${F.band?'on':''}" id="fB">${F.band?BANDS[F.band]:'가격'}${ic('down')}</button><button class="fc ${F.country?'on':''}" id="fC">${F.country||'나라'}${ic('down')}</button><button class="fc ${F.sort!=='band'?'on':''}" id="fS">${SORTS[F.sort]}${ic('down')}</button>${DB.cellar.length?`<button class="fc pl ${F.own?'on':''}" id="fO" aria-pressed="${F.own}">보유 중</button>`:''}`;
+  const up=()=>{drawList();toList()},on=F.band||F.country||F.type||F.sort!=='band'||F.own||F.viv;
+  $('#fb').innerHTML=`${on?`<button class="fc re" id="clr0" aria-label="조건 모두 풀기">${ic('reset')}</button>`:''}<button class="fc pl ${F.viv?'on':''}" id="fV" aria-pressed="${F.viv}">비비노 ${VMIN.toFixed(1)}+</button><button class="fc ${F.band?'on':''}" id="fB">${F.band?BANDS[F.band]:'가격'}${ic('down')}</button><button class="fc ${F.country?'on':''}" id="fC">${F.country||'나라'}${ic('down')}</button><button class="fc ${F.sort!=='band'?'on':''}" id="fS">${SORTS[F.sort]}${ic('down')}</button>${DB.cellar.length?`<button class="fc pl ${F.own?'on':''}" id="fO" aria-pressed="${F.own}">보유 중</button>`:''}`;
+  $('#fV').onclick=()=>{F.viv=!F.viv;up()};
   if($('#fO'))$('#fO').onclick=()=>{F.own=!F.own;up()};
   if(on)$('#clr0').onclick=clearF;
   $('#fB').onclick=()=>sheet('가격',[{v:0,t:'전체',n:n('band',0)},...[1,2,3,4,5].map(b=>({v:b,t:BANDS[b],n:n('band',b)}))],F.band,v=>{F.band=v;up()});
   $('#fC').onclick=()=>sheet('나라',[{v:'',t:'전체',n:n('country','')},...[...new Set(WINES.map(w=>w.c))].map(c=>({v:c,t:c,n:n('country',c)})).sort((a,b)=>b.n-a.n)],F.country,v=>{F.country=v;up()});
   $('#fS').onclick=()=>sheet('정렬',Object.entries(SORTS).map(([v,t])=>({v,t})),F.sort,v=>{F.sort=v;up()});
 }
-const clearF=()=>{Object.assign(F,{own:false,band:0,type:'',country:'',sort:'band'});drawList()};
+const clearF=()=>{Object.assign(F,{own:false,viv:false,band:0,type:'',country:'',sort:'band'});drawList()};
 const toList=()=>{const y=$('.kinds').offsetTop+$('.kinds').offsetHeight-64;if(scrollY>y)scrollTo(0,y)};
 function drawList(){
   const {hit,near}=search(F.q);let a=hit.filter(w=>pass(w));drawFilters(hit);
-  const v=w=>shown(w)[0]??9e9;if(F.sort==='low')a=[...a].sort((x,y)=>v(x)-v(y));if(F.sort==='high')a=[...a].sort((x,y)=>(shown(y)[0]??0)-(shown(x)[0]??0));if(F.sort==='name')a=[...a].sort((x,y)=>x.ko.localeCompare(y.ko,'ko'));
+  const v=w=>shown(w)[0]??9e9;if(F.sort==='low')a=[...a].sort((x,y)=>v(x)-v(y));if(F.sort==='high')a=[...a].sort((x,y)=>(shown(y)[0]??0)-(shown(x)[0]??0));if(F.sort==='viv')a=[...a].sort((x,y)=>(y.vv||0)-(x.vv||0));if(F.sort==='name')a=[...a].sort((x,y)=>x.ko.localeCompare(y.ko,'ko'));
   const q=F.q.trim(),el=$('#res');
   const add=`<section class="sec"><h2>찾는 와인이 없나요?</h2><p class="sm mut">적어 두면 나중에 사전에 넣을 수 있습니다.</p><a class="btn full" href="#/todo/new/${encodeURIComponent(q)}">추가할 목록에 적기</a></section>`;
   if(!a.length){const other=hit.length;el.innerHTML=`<div class="empty">${glass('W')}<b>${other?'조건에 맞는 와인이 없습니다':`'${esc(q)}' 검색 결과가 없습니다`}</b>${other?`가격·종류·나라 조건을 풀면 ${other}종이 있습니다.<button class="btn" id="clr" style="margin:16px auto 0">조건 풀기</button>`:near.length?'혹시 이 와인인가요?':''}</div>${near.length?`<ul class="list">${near.map(w=>rowHtml(w)).join('')}</ul>`:''}${add}`;
@@ -169,7 +171,7 @@ function vWine(id){
   $('#app').innerHTML=`${bar(w.ko,'',`<a class="ib" href="#/pick/${id}" aria-label="다른 와인과 비교">${ic('cmp')}</a><button class="ib" id="fav" aria-label="찜" aria-pressed="${fav}">${ic('heart')}</button>`,false)}
   <section class="hero band">${bottle(w)}<div class="tt"><div class="kd">${TYPE_KO[w.t]} · ${BANDS[w.b]}</div><h1>${esc(w.ko)}</h1><p class="en" lang="en">${esc(w.en)}</p><p class="desc" style="padding:0">${esc(w.d)}</p></div>
    <div class="two"><a class="btn pri" href="#/log/new/${id}">마신 기록</a>${haveN(id)?`<a class="btn" href="#/have">보유 ${haveN(id)}병</a>`:`<a class="btn" href="#/have/new/${id}">보유 추가</a>`}</div></section>
-  <section class="sec"><dl class="facts"><dt>느낌</dt><dd>${feel(w)}</dd><dt>산지</dt><dd>${esc(w.c)} · ${esc(w.r)}</dd><dt>품종</dt><dd>${esc(w.g)}</dd><dt>온도</dt><dd>${st.temp} · ${st.open}</dd></dl></section>
+  <section class="sec"><dl class="facts"><dt>느낌</dt><dd>${feel(w)}</dd>${w.vv?`<dt>비비노</dt><dd class="num"><b>${w.vv.toFixed(1)}</b> / 5 <span class="xs">사용자 평점 · 2026년 12월</span></dd>`:''}<dt>산지</dt><dd>${esc(w.c)} · ${esc(w.r)}</dd><dt>품종</dt><dd>${esc(w.g)}</dd><dt>온도</dt><dd>${st.temp} · ${st.open}</dd></dl></section>
   <section class="sec"><h2>이 가격, 싼 편일까?</h2>
    ${vs.length>1?`<label class="f">빈티지<select id="pv" data-t="빈티지"><option value="">전체 빈티지로 비교</option>${vs.map(v=>`<option value="${v}">${v}년산만 비교</option>`).join('')}</select></label>`:''}
    <div id="gz"></div><div class="money" style="margin-top:18px"><select id="pc" aria-label="통화">${Object.entries(CUR).map(([k,t])=>`<option value="${k}" data-l="${t}">${SYM[k]}</option>`).join('')}</select><input type="number" inputmode="decimal" id="pp" step="any" min="0" placeholder="눈앞의 가격" aria-label="눈앞의 가격">${pm('pp',5000).join('')}</div><div id="vd" aria-live="polite"></div></section>
@@ -240,7 +242,7 @@ function vCmp(q){
   <section class="sec"><h2>맛</h2>${TASTE.map((t,i)=>row(t+['<small>묵직한 정도</small>','<small>떫은맛</small>','<small>신맛</small>','<small>단맛</small>'][i],T(i).map(seg),only(T(i),true))).join('')}<p class="cap">품종·산지·양조 스타일로 정리한 5단계 등급이며 측정값은 아닙니다.</p></section>
   <section class="sec"><h2>가격</h2>${PR.filter(x=>ws.some(x[1])).map(([t,f])=>row(t,...pr(f))).join('')||'<p class="sm mut">확인한 가격이 없습니다.</p>'}${bs.some(Boolean)?row('국내에서 이 값이면 싼 편',bs.map(b=>b?`<b class="num pz">${won(b.lo)}</b> 이하${b.firm?'':'<br><span class="xs">자료가 적어 대략</span>'}`:none)):''}<p class="cap">${miss.length&&miss.length<3?miss.join('·')+' 가격은 확인하지 못했습니다. ':''}모은 가격의 가운데 값이며 빈티지가 섞여 있습니다. 면세·해외는 ${DB.fx.date} 환율로 바꿨고, 해외 가격에는 배송비와 관세가 없습니다.</p></section>
   <section class="sec"><h2>안주와 마시는 법</h2>${row('어울리는 안주',ws.map(w=>w.f.slice(0,3).map(esc).join('<br>')))}${row('온도',ws.map(w=>STYLES[w.st].temp))}${row('열기',ws.map(w=>esc(STYLES[w.st].open)))}</section>
-  <section class="sec"><h2>산지와 품종</h2>${row('산지',ws.map(w=>`${esc(w.c)}<br>${esc(w.r)}`))}${row('품종',ws.map(w=>esc(w.g)))}${ws.some(w=>w.lg)?row('유명한 해',ws.map(w=>w.lg?esc(w.lg):none)):''}</section>
+  <section class="sec"><h2>${ws.some(w=>w.vv)?'평점, 산지, 품종':'산지와 품종'}</h2>${ws.some(w=>w.vv)?row('비비노 평점',ws.map(w=>w.vv?`<b class="num">${w.vv.toFixed(1)}</b>`:none),only(ws.map(w=>w.vv??null),true),'가장 높음'):''}${row('산지',ws.map(w=>`${esc(w.c)}<br>${esc(w.r)}`))}${row('품종',ws.map(w=>esc(w.g)))}${ws.some(w=>w.lg)?row('유명한 해',ws.map(w=>w.lg?esc(w.lg):none)):''}</section>
   ${mine.some(x=>x!=null)||own.some(Boolean)?`<section class="sec"><h2>내 정보</h2>${mine.some(x=>x!=null)?row('내 별점',mine.map(x=>x==null?'<span class="mut">기록 없음</span>':`<b>${+x.toFixed(1)}점</b>`),only(mine,true)):''}${own.some(Boolean)?row('보유 중',own.map(n=>n?`<b>${n}병</b>`:'<span class="mut">없음</span>')):''}</section>`:''}</div>
   ${ws.length<CMAX?`<div class="pad"><button class="btn full" id="add">${ic('plus')}한 종 더 비교하기</button></div>`:''}`;
   const edit=()=>{cmpEdit=true;go('#/pick/'+ws.map(w=>w.id).join())};
@@ -271,7 +273,7 @@ function vPick(q,tab){
 }
 
 /* ===== 3. 추천 ===== */
-const FOOD={'한우·스테이크':{bdx:2,mer:2,ama:3,spred:2,viet:2,cab:3,auscab:3,bdxL:3,bdxR:3,chcab:3,mal:3,stosc:3,bru:3,ribera:3,syr:2,shz:2,rioja:2,neb:2},'양고기':{bdx:2,spred:3,ama:2,bdxL:3,syr:3,ribera:3,rioja:3,srhone:3,shz:3,cab:2,auscab:2,mourv:2,mal:2,bru:2},'삼겹살·목살':{spred:3,mer:2,bdx:2,srhone:3,zin:3,prim:3,mourv:3,mal:2,rioja:2,ries:2,champ:2,newpn:2},'양념갈비·불고기':{mer:2,ama:2,spred:2,viet:3,zin:3,prim:3,shz:3,chcab:2,mal:2,mourv:2},'치킨':{jura:3,champ:3,cava:3,newpn:2,rose:2,zin:2},'회·초밥':{bdxw:2,chab:3,sb:3,champ:3,cava:2,ries:2,itw:2},'굴·조개':{bdxw:2,chab:3,sb:3,champ:3,itw:2,cava:2},'새우·랍스터':{bdxw:3,burW:3,champ:3,sb:2,itw:2,rose:2,cava:2},'토마토 파스타·피자':{mer:2,bdx:2,spred:2,chi:3,stosc:2,bru:2,prim:2,rose:2},'크림 파스타':{jura:2,bdxw:2,burW:3,itw:2,champ:2,newpn:2},'매운 음식':{ries:3,mosc:2,rose:2,zin:2,cava:2},'오리·버섯':{jura:3,mer:3,bdx:2,burR:3,newpn:3,neb:3,srhone:3,bdxR:3,bru:2},'브라타·샐러드':{bdxw:2,sb:3,rose:3,champ:2,cava:2,itw:2,chi:2},'하드 치즈·하몽':{jura:3,spred:3,ama:3,bdx:2,rioja:3,bdxL:3,neb:3,bru:3,cab:2,auscab:2,mourv:2,tawny:2,ruby:2},'블루치즈':{tba:3,ama:3,ice:3,tok:3,tawny:3,ruby:3,saut:3,mal:2},'디저트':{tba:3,swsp:3,ice:3,tok:3,mosc:3,tawny:3,ruby:3,saut:3}};
+const FOOD={'한우·스테이크':{bdx:2,mer:2,ama:3,spred:2,viet:2,cab:3,auscab:3,bdxL:3,bdxR:3,chcab:3,mal:3,stosc:3,bru:3,ribera:3,syr:2,shz:2,rioja:2,neb:2},'양고기':{bdx:2,spred:3,ama:2,bdxL:3,syr:3,ribera:3,rioja:3,srhone:3,shz:3,cab:2,auscab:2,mourv:2,mal:2,bru:2},'삼겹살·목살':{spred:3,mer:2,bdx:2,srhone:3,zin:3,prim:3,mourv:3,mal:2,rioja:2,ries:2,champ:2,newpn:2},'양념갈비·불고기':{mer:2,ama:2,spred:2,viet:3,zin:3,prim:3,shz:3,chcab:2,mal:2,mourv:2},'치킨':{alba:2,jura:3,champ:3,cava:3,newpn:2,rose:2,zin:2},'회·초밥':{alba:3,bdxw:2,chab:3,sb:3,champ:3,cava:2,ries:2,itw:2},'굴·조개':{alba:3,bdxw:2,chab:3,sb:3,champ:3,itw:2,cava:2},'새우·랍스터':{alba:3,gew:2,bdxw:3,burW:3,champ:3,sb:2,itw:2,rose:2,cava:2},'토마토 파스타·피자':{mer:2,bdx:2,spred:2,chi:3,stosc:2,bru:2,prim:2,rose:2},'크림 파스타':{jura:2,bdxw:2,burW:3,itw:2,champ:2,newpn:2},'매운 음식':{gew:3,alba:2,ries:3,mosc:2,rose:2,zin:2,cava:2},'오리·버섯':{jura:3,mer:3,bdx:2,burR:3,newpn:3,neb:3,srhone:3,bdxR:3,bru:2},'브라타·샐러드':{alba:2,bdxw:2,sb:3,rose:3,champ:2,cava:2,itw:2,chi:2},'하드 치즈·하몽':{jura:3,spred:3,ama:3,bdx:2,rioja:3,bdxL:3,neb:3,bru:3,cab:2,auscab:2,mourv:2,tawny:2,ruby:2},'블루치즈':{gew:2,tba:3,ama:3,ice:3,tok:3,tawny:3,ruby:3,saut:3,mal:2},'디저트':{tba:3,swsp:3,ice:3,tok:3,mosc:3,tawny:3,ruby:3,saut:3}};
 const R={food:'',lo:3,hi:10,type:'',body:'',soft:false,skip:0,where:'국내'},BUD=[['1~3만원',1,3],['3~10만원',3,10],['10~20만원',10,20],['20~50만원',20,50],['50만원 이상',50,3000]],BODY={'':'무게','1':'가볍게','3':'보통 무게','5':'묵직하게'};
 const myTaste=()=>{const a=DB.logs.filter(l=>l.star>=4&&byId[l.wid]).map(l=>byId[l.wid]);if(!a.length)return null;return{x:[0,1,2,3].map(i=>a.reduce((s,w)=>s+w.x[i],0)/a.length),st:new Set(a.map(w=>w.st)),n:a.length}};
 const budName=()=>BUD.find(b=>b[1]===R.lo&&b[2]===R.hi)?.[0]||`${R.lo}~${R.hi}만원`;
@@ -390,14 +392,14 @@ function vStudy(p,arg){
     const at=v=>(v-4)/16*100,rows=TYPES.map(t=>`<a class="t${t.t}" href="#/study/types/${t.t}" data-j="${t.t}">${glass(t.t)}<span>${t.k.replace('샴페인·','')}</span><span class="rg num" style="--a:${at(t.r[0])}%;--b:${(t.r[1]-t.r[0])/16*100}%"><i></i><em class="${t.r[1]>15?'r':''}">${t.r[0]}~${t.r[1]}℃</em></span></a>`).join('');
     h(`<section class="sec"><h2>마시기 좋은 온도</h2><div class="temp">${rows}</div><p class="cap">왼쪽일수록 차갑게 마십니다. 냉장고는 보통 3~5℃입니다.</p></section>`+TYPES.map(t=>{const ws=WINES.filter(w=>w.t===t.t);return`<section class="sec" id="k${t.t}"><div class="kind"><div><h2>${t.k}</h2><p>${t.how}</p></div>${glass(t.t)}</div><dl class="facts" style="margin-top:10px"><dt>맛</dt><dd>${t.feel}</dd><dt>안주</dt><dd>${t.food}</dd><dt>온도</dt><dd>${t.temp}</dd><dt>알아두기</dt><dd>${t.tip}</dd><dt>가격</dt><dd class="num">${rangeOf(ws)}</dd></dl><button class="btn full" style="margin-top:18px" data-see="${t.t}">${t.k} ${ws.length}종 보기</button></section>`}).join(''));
     $$('[data-j]').forEach(a=>a.onclick=e=>{e.preventDefault();const y=$('#k'+a.dataset.j).getBoundingClientRect().top+scrollY-52;scrollTo({top:y,behavior:'smooth'})});
-    $$('[data-see]').forEach(b=>b.onclick=()=>{Object.assign(F,{own:false,q:'',band:0,country:'',sort:'band',type:b.dataset.see});go('#/')});
+    $$('[data-see]').forEach(b=>b.onclick=()=>{Object.assign(F,{own:false,viv:false,q:'',band:0,country:'',sort:'band',type:b.dataset.see});go('#/')});
   }
   if(p==='grapes'){
     const list=k=>GRAPES.split('\n').map(l=>l.split('|')).filter(g=>g[2]===k).map(g=>{const x=g[3].split(',').map(Number),ws=WINES.filter(w=>w.g.includes(g[7])||(g[8]&&w.g.includes(g[8])));return`<details><summary>${cluster(k==='레드'?'R':'W',x[0])}<span><b>${g[0]}</b><small lang="en">${g[1]}</small></span>${ic('down')}</summary><div><p>${g[4]}</p>${tasteBars(x,['바디','탄닌','산도'])}<dl class="facts"><dt>산지</dt><dd>${g[5]}</dd><dt>안주</dt><dd>${g[6]}</dd><dt>가격</dt><dd class="num">${rangeOf(ws)}</dd></dl>${ws.length?`<a class="btn full" href="#/find/${encodeURIComponent(g[7])}">이 품종 와인 ${ws.length}종 보기</a>`:''}</div></details>`}).join('');
     const c=arg==='화이트'?'화이트':'레드';h(`<section class="sec gr" style="padding-top:8px">${list(c)}<p class="cap">포도 색이 진할수록 묵직한 품종입니다. 가격에는 다른 품종과 섞은 와인도 들어 있습니다.</p></section>`,'',tabs(['레드','화이트'],c,'#/study/grapes/'));
   }
   if(p==='france'){const fr=towns.filter(t=>t[0]==='프랑스'),rs=[...new Set(fr.map(t=>t[1].split(' ')[0]))],c=rs.includes(arg)?arg:rs[0];h(`${c===rs[0]?`<section class="sec"><p class="lead">${COUNTRY.프랑스}</p></section>`:''}${group(fr.filter(t=>t[1].split(' ')[0]===c))}`,'',tabs(rs,c,'#/study/france/'))}
-  if(p==='world'){const cs=[...new Set(towns.map(t=>t[0]))].filter(c=>c!=='프랑스'),c=cs.includes(arg)?arg:cs[0],ws=WINES.filter(w=>w.c===c);h(`<section class="sec"><p class="lead">${COUNTRY[c]}</p><dl class="facts"><dt>가격</dt><dd class="num">${rangeOf(ws)}</dd></dl>${ws.length?`<button class="btn full" id="cf" style="margin-top:18px">${c} 와인 ${ws.length}종 보기</button>`:''}</section>${group(towns.filter(t=>t[0]===c))}`,'',tabs(cs,c,'#/study/world/'));if($('#cf'))$('#cf').onclick=()=>{Object.assign(F,{own:false,q:'',band:0,type:'',sort:'band',country:c});go('#/')}}
+  if(p==='world'){const cs=[...new Set(towns.map(t=>t[0]))].filter(c=>c!=='프랑스'),c=cs.includes(arg)?arg:cs[0],ws=WINES.filter(w=>w.c===c);h(`<section class="sec"><p class="lead">${COUNTRY[c]}</p><dl class="facts"><dt>가격</dt><dd class="num">${rangeOf(ws)}</dd></dl>${ws.length?`<button class="btn full" id="cf" style="margin-top:18px">${c} 와인 ${ws.length}종 보기</button>`:''}</section>${group(towns.filter(t=>t[0]===c))}`,'',tabs(cs,c,'#/study/world/'));if($('#cf'))$('#cf').onclick=()=>{Object.assign(F,{own:false,viv:false,q:'',band:0,type:'',sort:'band',country:c});go('#/')}}
   if(p==='grades'){const G=GRADES.split('<h3>').slice(1).map(x=>x.split('</h3>')),ns=G.map(g=>g[0].split('·').length>2?'그 외 나라':g[0]),i=Math.max(0,ns.indexOf(arg));h(`<section class="sec art">${G[i][1].replace(/<\/summary>/g,ic('down')+'</summary>')}</section>`,'',tabs(ns,ns[i],'#/study/grades/'))}
   if(p==='label')h(`<section class="sec art">${LABEL.replace('<div class="lbl">',`<div class="lbl"><svg viewBox="-2 0 114 60" aria-hidden="true">${chateau('#6D2E74')}</svg>`)}</section>`);
   if(p==='vintage')h(`<section class="sec">${vKey}<p class="cap">Wine Spectator 빈티지 차트(2026년 1월), 100점 만점입니다. 지역 전체 점수입니다.</p></section><section class="sec">${Object.values(VINT).map(v=>`<h4 style="margin:0 0 8px">${v.n}</h4>${strip(v.y)}<div style="height:18px"></div>`).join('')}</section>`,'색이 진한 해를 고르면 됩니다.');
@@ -454,7 +456,7 @@ const pos={};let lastKey='#/',lastI=0;const keep=f=>{const y=scrollY;f();scrollT
 const NAV=[['#/','찾기','search'],['#/rec','추천','glass'],['#/have','보유 중','wine'],['#/logs','내 기록','note'],['#/study','공부','book'],['#/more','더보기','more']];
 function render(restore){
   const h=location.hash||'#/',[,p,a,b,c]=h.split('/').map(x=>{try{return decodeURIComponent(x)}catch(e){return x}});
-  if(p==='find'){Object.assign(F,{own:false,q:a,band:0,type:'',country:'',sort:'band'});return swap('#/')}
+  if(p==='find'){Object.assign(F,{own:false,viv:false,q:a,band:0,type:'',country:'',sort:'band'});return swap('#/')}
   ({'':vHome,w:()=>vWine(a),price:()=>byId[a]?vPrice(a):vHome(),rec:vRec,cmp:()=>vCmp(a),pick:()=>vPick(a,b),logs:vLogs,log:()=>vLog(a,b,c),have:()=>vHave(a,b),study:()=>vStudy(a,b),more:vMore,todo:()=>vTodo(a,b),duty:vDuty,fx:vFx,backup:vBackup,about:vAbout}[p||'']||vHome)();
   const tab={w:'#/',cmp:'#/',pick:'#/',price:'#/',log:'#/logs',todo:'#/more',duty:'#/more',fx:'#/more',backup:'#/more',about:'#/more'}[p]||'#/'+(p||'');
   $('nav div').innerHTML=NAV.map(([u,t,i])=>`<a href="${u}" ${u===tab?'aria-current="page"':''}>${ic(i)}${t}</a>`).join('');enhance();
