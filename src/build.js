@@ -77,7 +77,7 @@ for(const w of W){const u=new Set();w.p=w.p.filter(p=>{const k=p.slice(0,3).join
 for(const id in P)if(!W.some(w=>w.id===id))throw Error('모르는 와인 '+id);
 for(const o of[CR,RV,VIV])for(const id in o)if(!W.some(w=>w.id===id))throw Error('모르는 와인 '+id);
 module.exports={W,SRC,VINT};
-const VER='1.9';
+const VER='1.9.1';
 const js=`const VER='${VER}';\nconst WINES=${JSON.stringify(W)};\nconst SRC=${JSON.stringify(SRC)};\nconst VINT=${JSON.stringify(VINT)};\nconst DN=${JSON.stringify(DN)};\nconst STYLES=${JSON.stringify(STYLES)};\n${rd('study.js')}\n${rd('art.js')}\n${rd('app.js')}`.replace(/<\/script/g,'<\\/script');
 const html=`<!DOCTYPE html>\n<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>나만의 와인 백과사전</title><meta name="claude:search" content="와인 950여 종의 국내·면세·해외 가격 그래프, 평점과 후기 분석, 맛 등급, 안주, 빈티지와 와인 공부 페이지"><meta name="format-detection" content="telephone=no"><style>\n${font('Pre','ui','45 920')}${font('Buri','title','700')}${rd('design.css')}\n</style></head><body><main id="app"></main><nav aria-label="메뉴"><div></div></nav><div id="toast" role="status"></div><script>\n${js}\n</script></body></html>`;
 // 앱 파일은 out/web에 만들고, 저장소 폴더라면 맨 위 폴더에도 바로 덮어씁니다
