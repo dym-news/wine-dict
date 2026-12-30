@@ -91,3 +91,5 @@ wt22|해외|세계 평균|Wine-Searcher 평균 (WineNews)|2022-08|USD|1|평균�
 vx|해외|영국|Vinissimus|2026-12|GBP|1|매장가|https://vinissimus.com/en/content/spain-10-most-expensive-red-wines
 cm26|해외|호주|Campbell Mattinson 가격표|2026-12|AUD|1|권장가|https://www.campbellmattinson.com/blog/australias-most-expensive-wines
 ssg|국내|한국|신세계백화점 강남점 (세계일보)|2026-09|KRW|1000|매장가|https://www.segye.com/newsView/20260909516133
+wcq|해외|미국|Wine.com (10~12월 화면)|2026-11|USD|1|매장가|https://www.wine.com/
+wcf|해외|미국|Wine.com 선구매 (10~12월 화면)|2026-11|USD|1|선구매가|https://www.wine.com/
